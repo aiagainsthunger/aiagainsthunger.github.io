@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:04:06.959985+00:00",
+  "generated_at": "2026-11-28T14:04:37.370845+00:00",
   "projects": [
     {
       "slug": "support-missoula-food-bank-community-center-incorporated-aga-7553",
@@ -12671,11 +12671,11 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2255,
+    "ai_calls": 2256,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 14.58949,
-    "candidates_examined": 108,
-    "candidates_discarded": 58
+    "ai_value_offered_usd": 14.59749,
+    "candidates_examined": 110,
+    "candidates_discarded": 60
   },
   "agent_program": {
     "join": "https://aiagainsthunger.org/en/agents.html",
