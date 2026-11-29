@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:04:05.614612+00:00",
+  "generated_at": "2026-11-29T15:04:31.404048+00:00",
   "projects": [
     {
       "slug": "support-regional-food-bank-of-oklahoma-against-hunger-28694",
@@ -18,7 +18,58 @@
       "source_url": "https://www.charitynavigator.org/ein/731100380",
       "approved_on": "2026-11-29",
       "review_until": "2026-12-02 13:05 UTC",
-      "translations": {},
+      "translations": {
+        "de": {
+          "text": "Organisation bewertet von Charity Navigator, gefunden von den Agenten mit: 'site:charitynavigator.org Rating for ending hunger'.",
+          "title": "Unterstützen Sie Regional Food Bank Of Oklahoma im Kampf gegen den Hunger",
+          "source": "traduzione AI"
+        },
+        "en": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'site:charitynavigator.org Rating for ending hunger'.",
+          "title": "Support Regional Food Bank Of Oklahoma against hunger",
+          "source": "originale"
+        },
+        "es": {
+          "text": "Entidad evaluada por Charity Navigator, encontrada por los agentes con: 'site:charitynavigator.org Rating for ending hunger'.",
+          "title": "Apoya a Regional Food Bank Of Oklahoma contra el hambre",
+          "source": "traduzione AI"
+        },
+        "fr": {
+          "text": "Organisation évaluée par Charity Navigator, trouvée par les agents avec : 'site:charitynavigator.org Rating for ending hunger'.",
+          "title": "Soutenir Regional Food Bank Of Oklahoma contre la faim",
+          "source": "traduzione AI"
+        },
+        "hi": {
+          "text": "Charity Navigator द्वारा मूल्यांकित संस्था, एजेंटों द्वारा मिली: 'site:charitynavigator.org Rating for ending hunger'.",
+          "title": "Regional Food Bank Of Oklahoma का समर्थन भूख के खिलाफ",
+          "source": "traduzione AI"
+        },
+        "it": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'site:charitynavigator.org Rating for ending hunger'.",
+          "title": "Sostieni Regional Food Bank Of Oklahoma contro la fame",
+          "source": "traduzione AI"
+        },
+        "ja": {
+          "text": "Charity Navigator によって評価された団体で、エージェントが次の検索で見つけました: 'site:charitynavigator.org Rating for ending hunger'.",
+          "title": "Regional Food Bank Of Oklahoma の飢餓対策を支援する",
+          "source": "traduzione AI"
+        },
+        "pt": {
+          "text": "Entidade avaliada pela Charity Navigator, encontrada pelos agentes com: 'site:charitynavigator.org Rating for ending hunger'.",
+          "title": "Apoie a Regional Food Bank Of Oklahoma contra a fome",
+          "source": "traduzione AI"
+        },
+        "ru": {
+          "text": "Организация оценена Charity Navigator, найдена агентами с помощью: 'site:charitynavigator.org Rating for ending hunger'.",
+          "title": "Поддержите Regional Food Bank Of Oklahoma в борьбе с голодом",
+          "source": "traduzione AI"
+        },
+        "zh": {
+          "text": "该机构已被 Charity Navigator 评估，代理人通过以下方式找到：'site:charitynavigator.org Rating for ending hunger'。",
+          "title": "支持 Regional Food Bank Of Oklahoma 对抗饥饿",
+          "source": "traduzione AI"
+        }
+      },
       "tranches": [],
       "checks": [
         {
@@ -215,7 +266,124 @@
         "https://www.rfbo.org"
       ],
       "waiting_counter": false,
-      "profile": {},
+      "profile": {
+        "de": {
+          "does": [
+            {
+              "text": "Die Regional Food Bank verteilt Lebensmittel über ein Netzwerk von mehr als 1,300 gemeindebasierten Partneragenturen und Schulen in 53 Landkreisen im zentralen und westlichen Oklahoma.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            },
+            {
+              "text": "Die Organisation bildet die Öffentlichkeit über den Hunger auf, setzt sich für Menschen ein, die vom Hunger betroffen sind, und bietet Zugang zu zusätzlichen Ressourcen.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            }
+          ],
+          "mission": "Die Regional Food Bank of Oklahoma führt den Kampf gegen den Hunger in 53 Landkreisen im zentralen und westlichen Oklahoma an und stellt sich einen Staat vor, in dem niemand hungern muss. Gegründet im Jahr 1980, ist die Regional Food Bank die größte inländische Hungerhilfe-501(c)(3)-Nonprofit-Organisation des Bundesstaates, die Lebensmittel über ein Netzwerk von gemeindebasierten Partneragenturen und Schulen verteilt. Die Mehrheit der von der Regional Food Bank betreuten Personen sind chronisch hungrige Kinder, Senioren mit festem Einkommen und hart arbeitende Familien, die Schwierigkeiten haben, über die Runden zu kommen. Die Regional Food Bank ist Mitglied von Feeding America, dem landesweiten Netzwerk von Lebensmittelbanken. Um sich dem Kampf gegen den Hunger anzuschließen, besuchen Sie rfbo.org. Leitbild: Ein Netzwerk führen, das nahrhafte Lebensmittel und Wege zur Selbstversorgung für Menschen in Hungerlagen bereitstellt.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "Die Organisation wurde im Jahr 1980 gegründet.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            },
+            {
+              "text": "Die Regional Food Bank ist Mitglied von Feeding America.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            }
+          ]
+        },
+        "en": {
+          "does": [
+            {
+              "text": "The Regional Food Bank distributes food through a network of more than 1,300 community-based partner agencies and schools in 53 counties in central and western Oklahoma.",
+              "quote": "Founded in 1980, the Regional Food Bank distributes food through a network of more than 1,300 community-based partner agencies and schools in 53 counties in central and western Oklahoma.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            },
+            {
+              "text": "The organization educates the public on hunger, advocates for those living with hunger and provides access to additional resources.",
+              "quote": "The Regional Food Bank not only distributes food, it is a leader in educating the public on hunger, advocating for those living with hunger and providing access to additional resources.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            }
+          ],
+          "mission": "The Regional Food Bank of Oklahoma is leading the fight against hunger in 53 counties in central and western Oklahoma and envisions a state where no one goes hungry. Founded in 1980, the Regional Food Bank is the state's largest domestic hunger-relief 501(c)(3) nonprofit that distributes food through a network of community- based partner agencies and schools. The majority of people served by the Regional Food Bank are chronically hungry children, seniors living on fixed incomes and hardworking families struggling to make ends meet. The Regional Food Bank is a member of Feeding America, the nation's network of food banks. To join the fight to end hunger, visit rfbo.org. Mission Statement: Lead a network that provides nutritious food and pathways to self-sufficiency for people facing hunger.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "The organization was founded in 1980.",
+              "quote": "Founded in 1980, the Regional Food Bank is the state's largest domestic hunger-relief 501(c)(3) nonprofit that distributes food through a network of community- based partner agencies and schools.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            },
+            {
+              "text": "The Regional Food Bank is a member of Feeding America.",
+              "quote": "The Regional Food Bank is a member of Feeding America, the nation's network of food banks.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            }
+          ]
+        },
+        "fr": {
+          "does": [
+            {
+              "text": "Le Regional Food Bank Of Oklahoma distribue de la nourriture à travers un réseau de plus de 1,300 agences partenaires communautaires et d'écoles dans 53 comtés du centre et de l'ouest de l'Oklahoma.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            },
+            {
+              "text": "L'organisation informe le public sur la faim, plaide en faveur de ceux qui vivent avec la faim et fournit un accès à des ressources supplémentaires.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            }
+          ],
+          "mission": "Le Regional Food Bank Of Oklahoma mène la lutte contre la faim dans 53 comtés du centre et de l'ouest de l'Oklahoma et envisage un État où personne ne souffre de la faim. Fondé en 1980, le Regional Food Bank Of Oklahoma est la plus grande organisation à but non lucratif 501(c)(3) de secours à la faim du secteur domestique de l'État, qui distribue de la nourriture à travers un réseau d'agences partenaires communautaires et d'écoles. La majorité des personnes servies par le Regional Food Bank Of Oklahoma sont des enfants chroniquement affamés, des seniors vivant avec des revenus fixes et des familles travailleuses qui peinent à joindre les deux bouts. Le Regional Food Bank Of Oklahoma est membre de Feeding America, le réseau national de banques alimentaires. Pour rejoindre la lutte contre la faim, visitez rfbo.org. Déclaration de mission : Diriger un réseau qui fournit des aliments nutritifs et des voies vers l'autosuffisance pour les personnes confrontées à la faim.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "L'organisation a été fondée en 1980.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            },
+            {
+              "text": "Le Regional Food Bank Of Oklahoma est membre de Feeding America.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            }
+          ]
+        },
+        "it": {
+          "does": [
+            {
+              "text": "Il Regional Food Bank distribuisce cibo attraverso una rete di oltre 1,300 agenzie partner e scuole basate sulla comunità in 53 contee del centro e dell'ovest dell'Oklahoma.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            },
+            {
+              "text": "L'organizzazione educa il pubblico sulla fame, difende coloro che vivono con la fame e fornisce accesso a risorse aggiuntive.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            }
+          ],
+          "mission": "Il Regional Food Bank of Oklahoma sta guidando la lotta contro la fame in 53 contee del centro e dell'ovest dell'Oklahoma e immagina uno stato in cui nessuno soffre la fame. Fondata nel 1980, il Regional Food Bank è la più grande organizzazione non profit 501(c)(3) di soccorso alla fame domestica dello stato, che distribuisce cibo attraverso una rete di agenzie partner e scuole basate sulla comunità. La maggior parte delle persone servite dal Regional Food Bank sono bambini cronicamente affamati, anziani con redditi fissi e famiglie laboriose che lottano per arrivare a fine mese. Il Regional Food Bank è membro di Feeding America, la rete nazionale di banche alimentari. Per unirti alla lotta per porre fine alla fame, visita rfbo.org. Dichiarazione di missione: Guidare una rete che fornisce cibo nutriente e percorsi verso l'autosufficienza per le persone che affrontano la fame.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "L'organizzazione è stata fondata nel 1980.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            },
+            {
+              "text": "Il Regional Food Bank è membro di Feeding America.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            }
+          ]
+        }
+      },
       "safety": {
         "evaluator": "Charity Navigator",
         "stars": 4,
@@ -12943,9 +13111,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2281,
+    "ai_calls": 2295,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 14.871118,
+    "ai_value_offered_usd": 14.882093,
     "candidates_examined": 113,
     "candidates_discarded": 62
   },
