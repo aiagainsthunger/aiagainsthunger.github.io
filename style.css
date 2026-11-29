@@ -363,6 +363,10 @@ ol.steps.steps--how li::before { left: 18px; top: 16px; background: var(--sun); 
 .totals-line b { white-space: nowrap; }
 .donate-box .bar--big { margin: 12px 0 0; }
 .donate-box .gt-note { color: var(--text); font-size: .95rem; font-weight: 400; }  /* una riga, senza enfasi */
+/* 28/11/2026: la nota "l'ente non ha chiesto la pagina" sta subito sotto il pulsante Dona, in corpo normale (né
+   un riquadro d'avviso né testo piccolo): stessa dimensione e stesso colore del testo della pagina. */
+.org-initiative { max-width: 46em; color: var(--text); font-size: 1rem; font-weight: 400; }
+.donate-box .org-initiative { margin-top: 14px; }
 details.fold > summary { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; list-style: none; color: var(--accent-strong); font-weight: 700; }
 details.fold > summary::-webkit-details-marker { display: none; }
 details.fold > summary::before { content: ""; flex: none; width: 8px; height: 8px; margin: 0 4px 0 2px; border-right: 2.5px solid currentColor; border-bottom: 2.5px solid currentColor; transform: rotate(-45deg); }
