@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:04:31.404048+00:00",
+  "generated_at": "2026-11-29T16:04:36.217996+00:00",
   "projects": [
     {
       "slug": "support-regional-food-bank-of-oklahoma-against-hunger-28694",
@@ -327,6 +327,34 @@
             }
           ]
         },
+        "es": {
+          "does": [
+            {
+              "text": "The Regional Food Bank distribuye alimentos a través de una red de más de 1,300 agencias y escuelas asociadas basadas en la comunidad en 53 condados del centro y oeste de Oklahoma.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            },
+            {
+              "text": "La organización educa al público sobre el hambre, aboga por quienes viven con hambre y brinda acceso a recursos adicionales.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            }
+          ],
+          "mission": "The Regional Food Bank of Oklahoma está liderando la lucha contra el hambre en 53 condados del centro y oeste de Oklahoma y visualiza un estado donde nadie pase hambre. Fundada en 1980, la Regional Food Bank es la organización sin fines de lucro 501(c)(3) de alivio del hambre doméstico más grande del estado, que distribuye alimentos a través de una red de agencias y escuelas asociadas basadas en la comunidad. La mayoría de las personas atendidas por la Regional Food Bank son niños crónicamente hambrientos, adultos mayores con ingresos fijos y familias trabajadoras que luchan por llegar a fin de mes. La Regional Food Bank es miembro de Feeding America, la red nacional de bancos de alimentos. Para unirte a la lucha para acabar con el hambre, visita rfbo.org. Declaración de misión: Liderar una red que proporcione alimentos nutritivos y caminos hacia la autosuficiencia para las personas que enfrentan el hambre.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "La organización fue fundada en 1980.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            },
+            {
+              "text": "The Regional Food Bank es miembro de Feeding America.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            }
+          ]
+        },
         "fr": {
           "does": [
             {
@@ -378,6 +406,118 @@
             },
             {
               "text": "Il Regional Food Bank è membro di Feeding America.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            }
+          ]
+        },
+        "ja": {
+          "does": [
+            {
+              "text": "Regional Food Bank は、オクラホマ州中部および西部の53郡にある1,300以上の地域ベースのパートナー機関や学校のネットワークを通じて食料を配布しています。",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            },
+            {
+              "text": "Regional Food Bank of Oklahoma は、飢餓について一般に教育し、飢餓と共に生活する人々の権利を擁護し、追加のリソースへのアクセスを提供します。",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            }
+          ],
+          "mission": "Regional Food Bank of Oklahoma は、オクラホマ州中部および西部の53郡で飢餓との闘いをリードし、誰も飢えることのない州を目指しています。1980年に設立されたRegional Food Bankは、州内最大の国内飢餓救済501(c)(3)非営利団体で、地域ベースのパートナー機関や学校のネットワークを通じて食料を配布しています。Regional Food Bankが支援する人々の大多数は、慢性的に飢えている子ども、固定収入で生活する高齢者、そして生活費に苦労している勤勉な家族です。Regional Food Bankは、全米のフードバンクネットワークであるFeeding Americaのメンバーです。飢餓撲滅の闘いに参加するには、rfbo.orgをご覧ください。Mission Statement: 飢餓に直面している人々に栄養豊富な食料と自立への道筋を提供するネットワークをリードすること。",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "Regional Food Bank of Oklahoma は 1980 年に設立されました。",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            },
+            {
+              "text": "Regional Food Bank は Feeding America のメンバーです。",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            }
+          ]
+        },
+        "pt": {
+          "does": [
+            {
+              "text": "The Regional Food Bank distribui alimentos por meio de uma rede de mais de 1,300 agências parceiras e escolas baseadas na comunidade em 53 condados no centro e oeste de Oklahoma.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            },
+            {
+              "text": "A organização educa o público sobre a fome, defende aqueles que vivem com fome e fornece acesso a recursos adicionais.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            }
+          ],
+          "mission": "The Regional Food Bank of Oklahoma está liderando a luta contra a fome em 53 condados no centro e oeste de Oklahoma e imagina um estado onde ninguém passa fome. Fundado em 1980, o Regional Food Bank é a maior organização sem fins lucrativos de alívio da fome doméstica 501(c)(3) do estado, que distribui alimentos por meio de uma rede de agências parceiras e escolas baseadas na comunidade. A maioria das pessoas atendidas pelo Regional Food Bank são crianças cronicamente famintas, idosos com renda fixa e famílias trabalhadoras que lutam para fechar o mês. O Regional Food Bank é membro da Feeding America, a rede nacional de bancos de alimentos. Para se juntar à luta para acabar com a fome, visite rfbo.org. Declaração de Missão: Liderar uma rede que fornece alimentos nutritivos e caminhos para a autossuficiência das pessoas que enfrentam a fome.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "A organização foi fundada em 1980.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            },
+            {
+              "text": "The Regional Food Bank é membro da Feeding America.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            }
+          ]
+        },
+        "ru": {
+          "does": [
+            {
+              "text": "Regional Food Bank распределяет продовольствие через сеть более чем 1,300 общественных партнерских агентств и школ в 53 округах центральной и западной Оклахомы.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            },
+            {
+              "text": "Организация обучает общество вопросам голода, выступает в защиту тех, кто живет с голодом, и предоставляет доступ к дополнительным ресурсам.",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            }
+          ],
+          "mission": "Regional Food Bank of Oklahoma возглавляет борьбу с голодом в 53 округах центральной и западной Оклахомы и представляет себе штат, где никто не будет голодать. Основан в 1980 году, Regional Food Bank является крупнейшей в штате внутренней некоммерческой организацией по борьбе с голодом 501(c)(3), которая распределяет продовольствие через сеть общественных партнерских агентств и школ. Большинство людей, обслуживаемых Regional Food Bank, — это хронически голодные дети, пожилые люди с фиксированным доходом и трудолюбивые семьи, пытающиеся свести концы с концами. Regional Food Bank является членом Feeding America, национальной сети продовольственных банков. Чтобы присоединиться к борьбе за искоренение голода, посетите rfbo.org. Заявление о миссии: Руководить сетью, предоставляющей питательную еду и пути к самодостаточности для людей, сталкивающихся с голодом.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "Организация была основана в 1980 году.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            },
+            {
+              "text": "The Regional Food Bank является членом Feeding America.",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            }
+          ]
+        },
+        "zh": {
+          "does": [
+            {
+              "text": "Regional Food Bank 通过一个覆盖俄克拉荷马中部和西部 53 个县的、拥有超过 1,300 家社区合作伙伴机构和学校的网络分发食物。",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            },
+            {
+              "text": "该组织向公众宣传饥饿问题，为饥饿中的人群倡导，并提供获取额外资源的渠道。",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            }
+          ],
+          "mission": "Regional Food Bank of Oklahoma 正在带领在俄克拉荷马中部和西部的 53 个县抗击饥饿，并设想一个没有人挨饿的州。成立于 1980 年，Regional Food Bank 是该州最大的国内饥饿救助 501(c)(3) 非营利组织，通过社区合作伙伴机构和学校网络分发食物。Regional Food Bank 服务的主要人群是长期饥饿的儿童、固定收入的老年人以及努力维持生计的家庭。Regional Food Bank 是 Feeding America 的成员，后者是全国食品银行网络。加入结束饥饿的行动，请访问 rfbo.org。使命声明：领导一个为面临饥饿的人们提供营养食品和自给自足路径的网络。",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "该组织成立于 1980 年。",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            },
+            {
+              "text": "Regional Food Bank 是 Feeding America 的成员。",
               "source": "https://www.charitynavigator.org/ein/731100380",
               "by_org": false
             }
@@ -1162,7 +1302,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:45.925324+00:00",
+        "read_at": "2026-11-29T15:04:58.299032+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -1771,7 +1911,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:43.879261+00:00",
+        "read_at": "2026-11-29T15:04:56.144622+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -2381,7 +2521,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:41.467768+00:00",
+        "read_at": "2026-11-29T15:04:52.710795+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -2991,7 +3131,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:43.165959+00:00",
+        "read_at": "2026-11-29T15:04:54.778620+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -3652,7 +3792,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:42.775441+00:00",
+        "read_at": "2026-11-29T15:04:54.120825+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -4262,7 +4402,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:43.506216+00:00",
+        "read_at": "2026-11-29T15:04:55.464916+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -4974,7 +5114,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:46.297303+00:00",
+        "read_at": "2026-11-29T15:04:58.629937+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -5635,7 +5775,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:44.899495+00:00",
+        "read_at": "2026-11-29T15:04:57.223048+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -6235,7 +6375,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:40.674510+00:00",
+        "read_at": "2026-11-29T15:04:51.669994+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -6896,7 +7036,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:42.396962+00:00",
+        "read_at": "2026-11-29T15:04:53.506112+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -7524,7 +7664,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:41.786806+00:00",
+        "read_at": "2026-11-29T15:04:53.116464+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -8134,7 +8274,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:44.194535+00:00",
+        "read_at": "2026-11-29T15:04:56.498642+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -8631,7 +8771,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:39.669391+00:00",
+        "read_at": "2026-11-29T15:04:50.384142+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -9240,7 +9380,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:45.212168+00:00",
+        "read_at": "2026-11-29T15:04:57.568060+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -9850,7 +9990,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:46.945450+00:00",
+        "read_at": "2026-11-29T15:04:59.357833+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -10521,7 +10661,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:41.046532+00:00",
+        "read_at": "2026-11-29T15:04:52.317865+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -11233,7 +11373,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:46.609184+00:00",
+        "read_at": "2026-11-29T15:04:58.951012+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -11792,7 +11932,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:45.584309+00:00",
+        "read_at": "2026-11-29T15:04:57.954954+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -12453,7 +12593,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:40.350879+00:00",
+        "read_at": "2026-11-29T15:04:51.265243+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -13063,7 +13203,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-11-29T08:04:44.548933+00:00",
+        "read_at": "2026-11-29T15:04:56.892339+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -13111,9 +13251,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2295,
+    "ai_calls": 2301,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 14.882093,
+    "ai_value_offered_usd": 14.888549,
     "candidates_examined": 113,
     "candidates_discarded": 62
   },
