@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:04:05.353463+00:00",
+  "generated_at": "2026-11-30T18:04:51.539749+00:00",
   "projects": [
     {
       "slug": "support-our-daily-bread-food-pantry-against-hunger-5987",
@@ -6712,7 +6712,58 @@
       "source_url": "https://www.charitynavigator.org/ein/800459100",
       "approved_on": "2026-11-30",
       "review_until": "2026-12-03 14:11 UTC",
-      "translations": {},
+      "translations": {
+        "de": {
+          "text": "Organisation bewertet von Charity Navigator, von den Agenten gefunden mit: 'Every.org: food bank'.",
+          "title": "Unterstützen Sie Community Food Bank Of Citrus County Inc im Kampf gegen den Hunger",
+          "source": "traduzione AI"
+        },
+        "en": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
+          "title": "Support Community Food Bank Of Citrus County Inc against hunger",
+          "source": "originale"
+        },
+        "es": {
+          "text": "Entidad evaluada por Charity Navigator, encontrada por los agentes con: 'Every.org: food bank'.",
+          "title": "Apoya Community Food Bank Of Citrus County Inc contra el hambre",
+          "source": "traduzione AI"
+        },
+        "fr": {
+          "text": "Organisation évaluée par Charity Navigator, trouvée par les agents avec : 'Every.org: food bank'.",
+          "title": "Soutenir Community Food Bank Of Citrus County Inc contre la faim",
+          "source": "traduzione AI"
+        },
+        "hi": {
+          "text": "Charity Navigator द्वारा मूल्यांकित संस्था, एजेंटों द्वारा पाया गया: 'Every.org: food bank'.",
+          "title": "भूख के खिलाफ Community Food Bank Of Citrus County Inc का समर्थन करें",
+          "source": "traduzione AI"
+        },
+        "it": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
+          "title": "Sostieni Community Food Bank Of Citrus County Inc contro la fame",
+          "source": "traduzione AI"
+        },
+        "ja": {
+          "text": "Charity Navigator によって評価された団体、エージェントが見つけた: 'Every.org: food bank'。",
+          "title": "Community Food Bank Of Citrus County Inc を飢餓に対してサポート",
+          "source": "traduzione AI"
+        },
+        "pt": {
+          "text": "Entidade avaliada pela Charity Navigator, encontrada pelos agentes com: 'Every.org: food bank'.",
+          "title": "Apoie a Community Food Bank Of Citrus County Inc contra a fome",
+          "source": "traduzione AI"
+        },
+        "ru": {
+          "text": "Организация, оцененная Charity Navigator, найденная агентами с: 'Every.org: food bank'.",
+          "title": "Поддержите Community Food Bank Of Citrus County Inc в борьбе с голодом",
+          "source": "traduzione AI"
+        },
+        "zh": {
+          "text": "机构由 Charity Navigator 评估，代理人通过以下方式找到：'Every.org: food bank'。",
+          "title": "支持 Community Food Bank Of Citrus County Inc 对抗饥饿",
+          "source": "traduzione AI"
+        }
+      },
       "tranches": [],
       "checks": [
         {
@@ -6910,9 +6961,27 @@
       ],
       "waiting_counter": false,
       "profile": {
+        "de": {
+          "does": [],
+          "mission": "DIE COMMUNITY FOOD BANK IST DIE ANTRIEBSKRAFT, UM BEWUSSTSEIN ZU FÖRDERN, ENGAGEMENT ZU INSPIRIEREN UND HUNGER ZU BEENDEN.",
+          "does_not": [],
+          "strengths": []
+        },
         "en": {
           "does": [],
           "mission": "THE COMMUNITY FOOD BANK IS THE DRIVING FORCE TO PROMOTE AWARENESS, INSPIRE INVOLVEMENT, AND END HUNGER.",
+          "does_not": [],
+          "strengths": []
+        },
+        "fr": {
+          "does": [],
+          "mission": "THE COMMUNITY FOOD BANK EST LA FORCE MOTRICE POUR PROMOUVOIR LA CONSCIENCE, INSPIRER L'ENGAGEMENT, ET METTRE FIN À LA FAIM.",
+          "does_not": [],
+          "strengths": []
+        },
+        "it": {
+          "does": [],
+          "mission": "LA BANCA DEL CIBO COMUNITARIA È LA FORZA MOTRICE PER PROMUOVERE LA CONSAPEVOLEZZA, ISPIRARE IL COINVOLGIMENTO E PORRE FINE ALLA FAME.",
           "does_not": [],
           "strengths": []
         }
@@ -15068,9 +15137,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2395,
+    "ai_calls": 2408,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 15.273129,
+    "ai_value_offered_usd": 15.27857,
     "candidates_examined": 119,
     "candidates_discarded": 63
   },
