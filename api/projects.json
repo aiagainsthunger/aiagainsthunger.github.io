@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:04:08.293327+00:00",
+  "generated_at": "2026-11-30T16:04:38.216195+00:00",
   "projects": [
     {
       "slug": "support-our-daily-bread-food-pantry-against-hunger-5987",
@@ -4460,7 +4460,53 @@
         "https://www.charitynavigator.org/ein/911224834"
       ],
       "waiting_counter": false,
-      "profile": {},
+      "profile": {
+        "en": {
+          "does": [
+            {
+              "text": "For 43 years, University District Food Bank has helped prevent hunger in Northeast Seattle neighborhoods.",
+              "quote": "For 43 years, University District Food Bank has helped prevent hunger in Northeast Seattle neighborhoods.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "Each week, families receive the groceries they need to prepare nutritionally balanced meals at home.",
+              "quote": "Each week, families receive the groceries they need to prepare nutritionally balanced meals at home.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "The home delivery program reaches homebound seniors and the backpack program provides kids with healthy meals and snacks for the weekend when school meals aren't available.",
+              "quote": "Our home delivery program reaches homebound seniors and our backpack program provides kids with healthy meals and snacks for the weekend when school meals aren't available.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            }
+          ],
+          "mission": "For 43 years, University District Food Bank has helped prevent hunger in Northeast Seattle neighborhoods. Each week, families receive the groceries they need to prepare nutritionally balanced meals at home. We are consistently one of the busiest food banks in the City of Seattle. Our home delivery program reaches homebound seniors and our backpack program provides kids with healthy meals and snacks for the weekend when school meals aren't available.",
+          "does_not": [
+            {
+              "text": "The organization primarily serves community members from specific zip codes including 98102, 98103, 98105, 98112, 98115, and 98125.",
+              "quote": "We welcome all customers although we primarily serve community members from zip codes 98102, 98103, 98105, 98112, 98115, and 98125.",
+              "source": "https://www.udistrictfoodbank.org/",
+              "by_org": true
+            }
+          ],
+          "strengths": [
+            {
+              "text": "For 43 years, University District Food Bank has helped prevent hunger in Northeast Seattle neighborhoods.",
+              "quote": "For 43 years, University District Food Bank has helped prevent hunger in Northeast Seattle neighborhoods.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "In July 2016, University District Food Bank moved from the University Christian Church into a new home, one shared with 49 affordable housing apartments and a job skills training coffee shop.",
+              "quote": "In July 2016, University District Food Bank moved from the University Christian Church into a new home, one shared with 49 affordable housing apartments and a job skills training coffee shop.",
+              "source": "https://www.udistrictfoodbank.org/whoweare",
+              "by_org": true
+            }
+          ]
+        }
+      },
       "safety": {
         "evaluator": "Charity Navigator",
         "stars": 4,
@@ -6695,7 +6741,14 @@
         "https://www.taxexemptworld.com/organization.asp?tn=1746204"
       ],
       "waiting_counter": false,
-      "profile": {},
+      "profile": {
+        "en": {
+          "does": [],
+          "mission": "THE COMMUNITY FOOD BANK IS THE DRIVING FORCE TO PROMOTE AWARENESS, INSPIRE INVOLVEMENT, AND END HUNGER.",
+          "does_not": [],
+          "strengths": []
+        }
+      },
       "safety": {
         "evaluator": "Charity Navigator",
         "stars": 4,
@@ -8869,7 +8922,46 @@
         "https://www.charitynavigator.org/ein/840772672"
       ],
       "waiting_counter": false,
-      "profile": {},
+      "profile": {
+        "en": {
+          "does": [
+            {
+              "text": "Food Bank of the Rockies operates as the largest hunger-relief organization in the Rocky Mountain region.",
+              "quote": "Food Bank of the Rockies is the largest hunger-relief organization in the Rocky Mountain region.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "Since 1978, the organization has put the power of community to work for neighbors in need through partnerships, programs, and people.",
+              "quote": "Since 1978, we’ve put the power of community to work for our neighbors in need. Through partnerships. Through programs. Through people. Through you.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "The organization provides food and necessities to people in need through signature programs and by teaming up with hundreds of Hunger Relief Partners to serve communities across Colorado and Wyoming.",
+              "quote": "We provide food and necessities to people in need through signature programs and by teaming up with hundreds of Hunger Relief Partners to serve communities across Colorado and Wyoming, the largest food bank coverage area in the contiguous United States.",
+              "source": "https://www.foodbankrockies.org/",
+              "by_org": true
+            }
+          ],
+          "mission": "Food Bank of the Rockies is the largest hunger-relief organization in the Rocky Mountain region. Since 1978, we’ve put the power of community to work for our neighbors in need. Through partnerships. Through programs. Through people. Through you. Everything we do is fueled by the support of our community and donors, and 96 cents of every dollar goes directly to distribution. With support from our community, we distribute enough food daily for 195,000 meals. For more information: foodbankrockies.org.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "The organization allocates 96 cents of every dollar directly to distribution.",
+              "quote": "Everything we do is fueled by the support of our community and donors, and 96 cents of every dollar goes directly to distribution.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "Food Bank of the Rockies has been operating since 1978.",
+              "quote": "Since 1978, we’ve put the power of community to work for our neighbors in need.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            }
+          ]
+        }
+      },
       "safety": {
         "evaluator": "Charity Navigator",
         "stars": 4,
@@ -9552,7 +9644,58 @@
       "source_url": "https://www.charitynavigator.org/ein/382424756",
       "approved_on": "2026-11-30",
       "review_until": "2026-12-03 13:13 UTC",
-      "translations": {},
+      "translations": {
+        "de": {
+          "text": "Organisation bewertet von Charity Navigator, gefunden von den Agenten mit: 'Every.org: food bank'.",
+          "title": "Unterstützen Sie die Greater Lansing Food Bank im Kampf gegen den Hunger",
+          "source": "traduzione AI"
+        },
+        "en": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
+          "title": "Support Greater Lansing Food Bank against hunger",
+          "source": "originale"
+        },
+        "es": {
+          "text": "Entidad evaluada por Charity Navigator, encontrada por los agentes con: 'Every.org: food bank'.",
+          "title": "Apoya a Greater Lansing Food Bank contra el hambre",
+          "source": "traduzione AI"
+        },
+        "fr": {
+          "text": "Organisation évaluée par Charity Navigator, trouvée par les agents avec : 'Every.org: food bank'.",
+          "title": "Soutenez Greater Lansing Food Bank contre la faim",
+          "source": "traduzione AI"
+        },
+        "hi": {
+          "text": "Charity Navigator द्वारा मूल्यांकित संस्था, एजेंटों द्वारा मिली: 'Every.org: food bank'.",
+          "title": "भूख के खिलाफ Greater Lansing Food Bank का समर्थन करें",
+          "source": "traduzione AI"
+        },
+        "it": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
+          "title": "Sostieni Greater Lansing Food Bank contro la fame",
+          "source": "traduzione AI"
+        },
+        "ja": {
+          "text": "Charity Navigator によって評価された団体、エージェントが見つけた: 'Every.org: food bank'.",
+          "title": "飢餓に対して Greater Lansing Food Bank を支援する",
+          "source": "traduzione AI"
+        },
+        "pt": {
+          "text": "Entidade avaliada pela Charity Navigator, encontrada pelos agentes com: 'Every.org: food bank'.",
+          "title": "Apoie Greater Lansing Food Bank contra a fome",
+          "source": "traduzione AI"
+        },
+        "ru": {
+          "text": "Организация, оцененная Charity Navigator, найденная агентами с: 'Every.org: food bank'.",
+          "title": "Поддержите Greater Lansing Food Bank в борьбе с голодом",
+          "source": "traduzione AI"
+        },
+        "zh": {
+          "text": "机构经 Charity Navigator 评估，由代理人通过：'Every.org: food bank' 找到。",
+          "title": "支持 Greater Lansing Food Bank 对抗饥饿",
+          "source": "traduzione AI"
+        }
+      },
       "tranches": [],
       "checks": [
         {
@@ -9750,9 +9893,27 @@
       ],
       "waiting_counter": false,
       "profile": {
+        "de": {
+          "does": [],
+          "mission": "Die Mission der Greater Lansing Food Bank ist es, durch Partnerschaften den Hunger Mahlzeit für Mahlzeit zu lindern, um eine Zukunft zu schaffen, in der jeder Zugang zu nahrhaftem Essen hat.",
+          "does_not": [],
+          "strengths": []
+        },
         "en": {
           "does": [],
           "mission": "Greater Lansing Food Bank's mission it to partner to alleviate hunger on meal at a time, to create a future where everyone has access to nourishing food.",
+          "does_not": [],
+          "strengths": []
+        },
+        "fr": {
+          "does": [],
+          "mission": "La mission de Greater Lansing Food Bank est de s'associer pour soulager la faim un repas à la fois, afin de créer un avenir où chacun a accès à une nourriture nourrissante.",
+          "does_not": [],
+          "strengths": []
+        },
+        "it": {
+          "does": [],
+          "mission": "La missione di Greater Lansing Food Bank è collaborare per alleviare la fame un pasto alla volta, per creare un futuro in cui tutti abbiano accesso a cibo nutriente.",
           "does_not": [],
           "strengths": []
         }
@@ -14739,9 +14900,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2365,
+    "ai_calls": 2383,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 15.253579,
+    "ai_value_offered_usd": 15.266714,
     "candidates_examined": 119,
     "candidates_discarded": 63
   },
