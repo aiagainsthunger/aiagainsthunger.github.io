@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:04:35.895243+00:00",
+  "generated_at": "2026-11-30T01:04:33.791183+00:00",
   "projects": [
     {
       "slug": "support-rhode-island-community-food-bank-association-against-7548",
@@ -13057,6 +13057,34 @@
             }
           ]
         },
+        "hi": {
+          "does": [
+            {
+              "text": "Regional Food Bank 53 काउंटियों में मध्य और पश्चिमी ओक्लाहोमा में 1,300 से अधिक सामुदायिक-आधारित साझेदार एजेंसियों और स्कूलों के नेटवर्क के माध्यम से भोजन वितरित करता है।",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            },
+            {
+              "text": "संगठन जनता को भूख के बारे में शिक्षित करता है, भूख से जूझ रहे लोगों के लिए वकालत करता है और अतिरिक्त संसाधनों तक पहुँच प्रदान करता है।",
+              "source": "https://www.regionalfoodbank.org",
+              "by_org": true
+            }
+          ],
+          "mission": "Regional Food Bank of Oklahoma 53 काउंटियों में मध्य और पश्चिमी ओक्लाहोमा में भूख के खिलाफ लड़ाई का नेतृत्व कर रहा है और एक ऐसे राज्य की कल्पना करता है जहाँ कोई भी भूखा नहीं रहता। 1980 में स्थापित, Regional Food Bank राज्य का सबसे बड़ा घरेलू भूख राहत 501(c)(3) गैर-लाभकारी संगठन है जो खाद्य को सामुदायिक-आधारित साझेदार एजेंसियों और स्कूलों के नेटवर्क के माध्यम से वितरित करता है। Regional Food Bank द्वारा सेवा प्राप्त अधिकांश लोग लगातार भूखे बच्चों, स्थिर आय वाले वरिष्ठ नागरिकों और कठिनाइयों से जूझते मेहनती परिवार हैं। Regional Food Bank Feeding America का सदस्य है, जो राष्ट्र का खाद्य बैंक नेटवर्क है। भूख समाप्त करने की लड़ाई में शामिल होने के लिए, rfbo.org पर जाएँ। मिशन स्टेटमेंट: एक ऐसा नेटवर्क नेतृत्व करना जो भूख से जूझ रहे लोगों को पोषक भोजन और आत्मनिर्भरता की राह प्रदान करता है।",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "संगठन की स्थापना 1980 में हुई थी।",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            },
+            {
+              "text": "Regional Food Bank Feeding America का सदस्य है।",
+              "source": "https://www.charitynavigator.org/ein/731100380",
+              "by_org": false
+            }
+          ]
+        },
         "it": {
           "does": [
             {
@@ -13251,9 +13279,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2301,
+    "ai_calls": 2308,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 14.888549,
+    "ai_value_offered_usd": 14.901753,
     "candidates_examined": 113,
     "candidates_discarded": 62
   },
