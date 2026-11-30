@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:04:38.216195+00:00",
+  "generated_at": "2026-11-30T17:04:05.353463+00:00",
   "projects": [
     {
       "slug": "support-our-daily-bread-food-pantry-against-hunger-5987",
@@ -4263,7 +4263,58 @@
       "source_url": "https://www.charitynavigator.org/ein/911224834",
       "approved_on": "2026-11-30",
       "review_until": "2026-12-03 14:05 UTC",
-      "translations": {},
+      "translations": {
+        "de": {
+          "text": "Organisation bewertet von Charity Navigator, von den Agenten gefunden mit: 'Every.org: food bank'.",
+          "title": "Unterstütze die University District Service League im Kampf gegen den Hunger",
+          "source": "traduzione AI"
+        },
+        "en": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
+          "title": "Support University District Service League against hunger",
+          "source": "originale"
+        },
+        "es": {
+          "text": "Entidad evaluada por Charity Navigator, encontrada por los agentes con: 'Every.org: food bank'.",
+          "title": "Apoya a University District Service League contra el hambre",
+          "source": "traduzione AI"
+        },
+        "fr": {
+          "text": "Organisation évaluée par Charity Navigator, trouvée par les agents avec : 'Every.org: food bank'.",
+          "title": "Soutenir University District Service League contre la faim",
+          "source": "traduzione AI"
+        },
+        "hi": {
+          "text": "Charity Navigator द्वारा मूल्यांकित संस्था, एजेंटों द्वारा पाया गया: 'Every.org: food bank'.",
+          "title": "University District Service League को भूख के खिलाफ समर्थन दें",
+          "source": "traduzione AI"
+        },
+        "it": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: banca alimentare'.",
+          "title": "Sostieni University District Service League contro la fame",
+          "source": "traduzione AI"
+        },
+        "ja": {
+          "text": "Charity Navigator によって評価された団体で、エージェントが見つけたのは: 'Every.org: food bank'。",
+          "title": "University District Service League を飢餓から支援する",
+          "source": "traduzione AI"
+        },
+        "pt": {
+          "text": "Entidade avaliada pela Charity Navigator, encontrada pelos agentes com: 'Every.org: food bank'.",
+          "title": "Apoie a University District Service League contra a fome",
+          "source": "traduzione AI"
+        },
+        "ru": {
+          "text": "Организация, оцененная Charity Navigator, найденная агентами с: 'Every.org: food bank'.",
+          "title": "Поддержите University District Service League в борьбе с голодом",
+          "source": "traduzione AI"
+        },
+        "zh": {
+          "text": "该机构经 Charity Navigator 评估，由代理人通过：'Every.org: food bank' 找到。",
+          "title": "支持 University District Service League 对抗饥饿",
+          "source": "traduzione AI"
+        }
+      },
       "tranches": [],
       "checks": [
         {
@@ -4461,6 +4512,45 @@
       ],
       "waiting_counter": false,
       "profile": {
+        "de": {
+          "does": [
+            {
+              "text": "Seit 43 Jahren hat die University District Food Bank dabei geholfen, Hunger in den nordöstlichen Stadtteilen von Seattle zu verhindern.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "Jede Woche erhalten Familien die Lebensmittel, die sie benötigen, um zu Hause nährstoffausgewogene Mahlzeiten zuzubereiten.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "Das Hauslieferprogramm erreicht zu Hause gebundene Senioren und das Rucksackprogramm versorgt Kinder am Wochenende mit gesunden Mahlzeiten und Snacks, wenn Schulmahlzeiten nicht verfügbar sind.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            }
+          ],
+          "mission": "Seit 43 Jahren hat die University District Food Bank dabei geholfen, Hunger in den nordöstlichen Stadtteilen von Seattle zu verhindern. Jede Woche erhalten Familien die Lebensmittel, die sie benötigen, um zu Hause nährstoffausgewogene Mahlzeiten zuzubereiten. Wir gehören konsequent zu den am stärksten frequentierten Tafeln in der Stadt Seattle. Unser Hauslieferprogramm erreicht zu Hause gebundene Senioren und unser Rucksackprogramm versorgt Kinder am Wochenende mit gesunden Mahlzeiten und Snacks, wenn Schulmahlzeiten nicht verfügbar sind.",
+          "does_not": [
+            {
+              "text": "Die Organisation bedient hauptsächlich Gemeindemitglieder aus bestimmten Postleitzahlen, darunter 98102, 98103, 98105, 98112, 98115 und 98125.",
+              "source": "https://www.udistrictfoodbank.org/",
+              "by_org": true
+            }
+          ],
+          "strengths": [
+            {
+              "text": "Seit 43 Jahren hat die University District Food Bank dabei geholfen, Hunger in den nordöstlichen Stadtteilen von Seattle zu verhindern.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "Im Juli 2016 zog die University District Food Bank von der University Christian Church in ein neues Zuhause um, das sich mit 49 bezahlbaren Wohnungsapartments und einem Café für berufliche Qualifizierung teilt.",
+              "source": "https://www.udistrictfoodbank.org/whoweare",
+              "by_org": true
+            }
+          ]
+        },
         "en": {
           "does": [
             {
@@ -4501,6 +4591,84 @@
             {
               "text": "In July 2016, University District Food Bank moved from the University Christian Church into a new home, one shared with 49 affordable housing apartments and a job skills training coffee shop.",
               "quote": "In July 2016, University District Food Bank moved from the University Christian Church into a new home, one shared with 49 affordable housing apartments and a job skills training coffee shop.",
+              "source": "https://www.udistrictfoodbank.org/whoweare",
+              "by_org": true
+            }
+          ]
+        },
+        "fr": {
+          "does": [
+            {
+              "text": "Depuis 43 ans, University District Food Bank a aidé à prévenir la faim dans les quartiers du nord‑est de Seattle.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "Chaque semaine, les familles reçoivent les épiceries dont elles ont besoin pour préparer des repas équilibrés sur le plan nutritionnel à la maison.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "Le programme de livraison à domicile atteint les aînés confinés à la maison et le programme de sacs à dos fournit aux enfants des repas sains et des collations pour le week‑end lorsque les repas scolaires ne sont pas disponibles.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            }
+          ],
+          "mission": "Depuis 43 ans, University District Food Bank a aidé à prévenir la faim dans les quartiers du nord‑est de Seattle. Chaque semaine, les familles reçoivent les épiceries dont elles ont besoin pour préparer des repas équilibrés sur le plan nutritionnel à la maison. Nous sommes constamment l’une des banques alimentaires les plus fréquentées de la ville de Seattle. Notre programme de livraison à domicile atteint les aînés confinés à la maison et notre programme de sacs à dos fournit aux enfants des repas sains et des collations pour le week‑end lorsque les repas scolaires ne sont pas disponibles.",
+          "does_not": [
+            {
+              "text": "L’organisation sert principalement les membres de la communauté provenant de codes postaux spécifiques, notamment 98102, 98103, 98105, 98112, 98115 et 98125.",
+              "source": "https://www.udistrictfoodbank.org/",
+              "by_org": true
+            }
+          ],
+          "strengths": [
+            {
+              "text": "Depuis 43 ans, University District Food Bank a aidé à prévenir la faim dans les quartiers du nord‑est de Seattle.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "En July 2016, University District Food Bank a déménagé de l'University Christian Church dans un nouveau domicile, partagé avec 49 appartements de logement abordable et un café de formation aux compétences professionnelles.",
+              "source": "https://www.udistrictfoodbank.org/whoweare",
+              "by_org": true
+            }
+          ]
+        },
+        "it": {
+          "does": [
+            {
+              "text": "Da 43 anni, University District Food Bank ha contribuito a prevenire la fame nei quartieri del Nordest di Seattle.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "Ogni settimana, le famiglie ricevono la spesa necessaria per preparare pasti nutrizionalmente equilibrati a casa.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "Il programma di consegna a domicilio raggiunge gli anziani non autosufficienti e il programma zaino fornisce ai bambini pasti e snack salutari per il fine settimana quando i pasti scolastici non sono disponibili.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            }
+          ],
+          "mission": "Da 43 anni, University District Food Bank ha contribuito a prevenire la fame nei quartieri del Nordest di Seattle. Ogni settimana, le famiglie ricevono la spesa necessaria per preparare pasti nutrizionalmente equilibrati a casa. Siamo costantemente uno dei banchi alimentari più occupati della Città di Seattle. Il nostro programma di consegna a domicilio raggiunge gli anziani non autosufficienti e il nostro programma zaino fornisce ai bambini pasti e snack salutari per il fine settimana quando i pasti scolastici non sono disponibili.",
+          "does_not": [
+            {
+              "text": "L'organizzazione serve principalmente i membri della comunità provenienti da codici postali specifici, tra cui 98102, 98103, 98105, 98112, 98115 e 98125.",
+              "source": "https://www.udistrictfoodbank.org/",
+              "by_org": true
+            }
+          ],
+          "strengths": [
+            {
+              "text": "Da 43 anni, University District Food Bank ha contribuito a prevenire la fame nei quartieri del Nordest di Seattle.",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "Nel luglio 2016, University District Food Bank si è trasferito dalla University Christian Church in una nuova sede, condivisa con 49 appartamenti di edilizia abitativa a prezzi accessibili e un caffè per la formazione di competenze professionali.",
               "source": "https://www.udistrictfoodbank.org/whoweare",
               "by_org": true
             }
@@ -14900,9 +15068,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2383,
+    "ai_calls": 2395,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 15.266714,
+    "ai_value_offered_usd": 15.273129,
     "candidates_examined": 119,
     "candidates_discarded": 63
   },
