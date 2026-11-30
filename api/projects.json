@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:04:51.539749+00:00",
+  "generated_at": "2026-11-30T19:04:05.575383+00:00",
   "projects": [
     {
       "slug": "support-our-daily-bread-food-pantry-against-hunger-5987",
@@ -8962,7 +8962,58 @@
       "source_url": "https://www.charitynavigator.org/ein/840772672",
       "approved_on": "2026-11-30",
       "review_until": "2026-12-03 14:07 UTC",
-      "translations": {},
+      "translations": {
+        "de": {
+          "text": "Organisation bewertet von Charity Navigator, gefunden von den Agenten mit: 'Every.org: food bank'.",
+          "title": "Unterstützen Sie Food Bank Of The Rockies im Kampf gegen den Hunger",
+          "source": "traduzione AI"
+        },
+        "en": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
+          "title": "Support Food Bank Of The Rockies against hunger",
+          "source": "originale"
+        },
+        "es": {
+          "text": "Entidad evaluada por Charity Navigator, encontrada por los agentes con: 'Every.org: food bank'.",
+          "title": "Apoya a Food Bank Of The Rockies contra el hambre",
+          "source": "traduzione AI"
+        },
+        "fr": {
+          "text": "Organisation évaluée par Charity Navigator, trouvée par les agents avec : 'Every.org: food bank'.",
+          "title": "Soutenez Food Bank Of The Rockies contre la faim",
+          "source": "traduzione AI"
+        },
+        "hi": {
+          "text": "Charity Navigator द्वारा मूल्यांकित संस्था, एजेंटों द्वारा पाया गया: 'Every.org: food bank'.",
+          "title": "Food Bank Of The Rockies का समर्थन भूख के खिलाफ",
+          "source": "traduzione AI"
+        },
+        "it": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
+          "title": "Sostieni Food Bank Of The Rockies contro la fame",
+          "source": "traduzione AI"
+        },
+        "ja": {
+          "text": "Charity Navigator によって評価された団体で、エージェントが次のように見つけました: 'Every.org: food bank'。",
+          "title": "飢餓に対して Food Bank Of The Rockies を支援する",
+          "source": "traduzione AI"
+        },
+        "pt": {
+          "text": "Entidade avaliada pela Charity Navigator, encontrada pelos agentes com: 'Every.org: food bank'.",
+          "title": "Apoie a Food Bank Of The Rockies contra a fome",
+          "source": "traduzione AI"
+        },
+        "ru": {
+          "text": "Организация, оцененная Charity Navigator, найденная агентами с: 'Every.org: food bank'.",
+          "title": "Поддержите Food Bank Of The Rockies в борьбе с голодом",
+          "source": "traduzione AI"
+        },
+        "zh": {
+          "text": "机构由 Charity Navigator 评估，代理人通过以下方式找到：'Every.org: food bank'。",
+          "title": "支持 Food Bank Of The Rockies 对抗饥饿",
+          "source": "traduzione AI"
+        }
+      },
       "tranches": [],
       "checks": [
         {
@@ -9160,6 +9211,39 @@
       ],
       "waiting_counter": false,
       "profile": {
+        "de": {
+          "does": [
+            {
+              "text": "Food Bank of the Rockies arbeitet als die größte Hungerhilfe-Organisation in der Rocky-Mountain-Region.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "Seit 1978 hat die Organisation die Kraft der Gemeinschaft für Nachbarn in Not durch Partnerschaften, Programme und Menschen eingesetzt.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "Die Organisation stellt Menschen in Not Lebensmittel und notwendige Dinge durch Signature-Programme und durch die Zusammenarbeit mit Hunderten von Hunger Relief Partners zur Verfügung, um Gemeinden in Colorado und Wyoming zu bedienen.",
+              "source": "https://www.foodbankrockies.org/",
+              "by_org": true
+            }
+          ],
+          "mission": "Food Bank of the Rockies ist die größte Hungerhilfe-Organisation in der Rocky-Mountain-Region. Seit 1978 haben wir die Kraft der Gemeinschaft für unsere Nachbarn in Not eingesetzt. Durch Partnerschaften. Durch Programme. Durch Menschen. Durch Sie. Alles, was wir tun, wird durch die Unterstützung unserer Gemeinschaft und Spender angetrieben, und 96 cents jedes Dollar gehen direkt in die Verteilung. Mit Unterstützung unserer Gemeinschaft verteilen wir täglich genug Lebensmittel für 195,000 Mahlzeiten. Für weitere Informationen: foodbankrockies.org.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "Die Organisation weist 96 cents jedes Dollar direkt der Verteilung zu.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "Food Bank of the Rockies ist seit 1978 tätig.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            }
+          ]
+        },
         "en": {
           "does": [
             {
@@ -9193,6 +9277,72 @@
             {
               "text": "Food Bank of the Rockies has been operating since 1978.",
               "quote": "Since 1978, we’ve put the power of community to work for our neighbors in need.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            }
+          ]
+        },
+        "fr": {
+          "does": [
+            {
+              "text": "Food Bank of the Rockies fonctionne comme la plus grande organisation de lutte contre la faim dans la région des montagnes Rocheuses.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "Depuis 1978, l'organisation a mis le pouvoir de la communauté au service des voisins dans le besoin grâce aux partenariats, aux programmes et aux personnes.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "L'organisation fournit de la nourriture et des produits de première nécessité aux personnes dans le besoin grâce à des programmes phares et en s'associant à des centaines de partenaires de secours contre la faim pour servir les communautés du Colorado et du Wyoming.",
+              "source": "https://www.foodbankrockies.org/",
+              "by_org": true
+            }
+          ],
+          "mission": "Food Bank of the Rockies est la plus grande organisation de lutte contre la faim dans la région des montagnes Rocheuses. Depuis 1978, nous mettons le pouvoir de la communauté au service de nos voisins dans le besoin. Grâce aux partenariats. Grâce aux programmes. Grâce aux personnes. Grâce à vous. Tout ce que nous faisons est alimenté par le soutien de notre communauté et de nos donateurs, et 96 cents de chaque dollar vont directement à la distribution. Avec le soutien de notre communauté, nous distribuons chaque jour suffisamment de nourriture pour 195,000 repas. Pour plus d'informations : foodbankrockies.org.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "L'organisation alloue 96 cents de chaque dollar directement à la distribution.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "Food Bank of the Rockies opère depuis 1978.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            }
+          ]
+        },
+        "it": {
+          "does": [
+            {
+              "text": "Food Bank of the Rockies opera come l'organizzazione di assistenza contro la fame più grande nella regione delle Montagne Rocciose.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "Dal 1978, l'organizzazione ha messo il potere della comunità al servizio dei vicini bisognosi attraverso partnership, programmi e persone.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "L'organizzazione fornisce cibo e beni di prima necessità alle persone bisognose attraverso programmi di punta e collaborando con centinaia di Hunger Relief Partners per servire le comunità in tutto il Colorado e il Wyoming.",
+              "source": "https://www.foodbankrockies.org/",
+              "by_org": true
+            }
+          ],
+          "mission": "Food Bank of the Rockies è l'organizzazione di assistenza contro la fame più grande nella regione delle Montagne Rocciose. Dal 1978, abbiamo messo il potere della comunità al servizio dei nostri vicini bisognosi. Attraverso partnership. Attraverso programmi. Attraverso le persone. Attraverso te. Tutto ciò che facciamo è alimentato dal sostegno della nostra comunità e dei donatori, e 96 cents di ogni dollaro vanno direttamente alla distribuzione. Con il supporto della nostra comunità, distribuiamo quotidianamente cibo sufficiente per 195,000 pasti. Per ulteriori informazioni: foodbankrockies.org.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "L'organizzazione assegna 96 cents di ogni dollaro direttamente alla distribuzione.",
+              "source": "https://www.charitynavigator.org/ein/840772672",
+              "by_org": false
+            },
+            {
+              "text": "Food Bank of the Rockies opera dal 1978.",
               "source": "https://www.charitynavigator.org/ein/840772672",
               "by_org": false
             }
@@ -15137,9 +15287,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2408,
+    "ai_calls": 2420,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 15.27857,
+    "ai_value_offered_usd": 15.284041,
     "candidates_examined": 119,
     "candidates_discarded": 63
   },
