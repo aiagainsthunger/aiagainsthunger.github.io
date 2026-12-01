@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:04:10.122453+00:00",
+  "generated_at": "2026-12-01T01:04:46.312252+00:00",
   "projects": [
     {
       "slug": "support-regional-food-bank-of-oklahoma-against-hunger-28694",
@@ -2920,6 +2920,40 @@
             }
           ]
         },
+        "es": {
+          "does": [
+            {
+              "text": "El Sumner Community Food Bank brinda alimentos nutritivos con dignidad a vecinos necesitados a través de donaciones y trabajo voluntario.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "La organización actúa como administradora de los excedentes de alimentos y aumenta la conciencia pública sobre los problemas de hambre.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "mission": "El Sumner Community Food Bank es una organización sin fines de lucro que brinda alimentos nutritivos con dignidad a nuestros vecinos necesitados a través de donaciones y el trabajo de voluntarios dedicados. Nuestra misión también es ser buenos administradores de los excedentes de alimentos y aumentar la conciencia pública sobre los problemas de hambre en nuestra comunidad.",
+          "does_not": [
+            {
+              "text": "La organización no rechaza a nadie y brinda asistencia sin tener en cuenta diversas características personales.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "strengths": [
+            {
+              "text": "El Sumner Community Food Bank ha estado sirviendo a la comunidad desde 1985.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "El banco de alimentos es una organización independiente, registrada, sin fines de lucro y caritativa 501(c)3.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ]
+        },
         "fr": {
           "does": [
             {
@@ -2954,6 +2988,40 @@
             }
           ]
         },
+        "hi": {
+          "does": [
+            {
+              "text": "Sumner Community Food Bank दानों और स्वयंसेवी कार्य के माध्यम से जरूरतमंद पड़ोसियों को सम्मान के साथ पोषक भोजन प्रदान करता है।",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "संगठन भोजन की अधिकता का प्रबंधन करता है और भूख के मुद्दों पर सार्वजनिक जागरूकता बढ़ाता है।",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "mission": "Sumner Community Food Bank एक गैर-लाभकारी संगठन है जो दानों और समर्पित स्वयंसेवकों के कार्य के माध्यम से जरूरतमंद पड़ोसियों को सम्मान के साथ पोषक भोजन प्रदान करता है। हमारा मिशन भोजन की अधिकता का अच्छा प्रबंधन करना और हमारे समुदाय में भूख के मुद्दों पर सार्वजनिक जागरूकता बढ़ाना भी है।",
+          "does_not": [
+            {
+              "text": "संगठन किसी को भी अस्वीकार नहीं करता और विभिन्न व्यक्तिगत विशेषताओं की परवाह किए बिना सहायता प्रदान करता है।",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "strengths": [
+            {
+              "text": "Sumner Community Food Bank 1985 से समुदाय की सेवा कर रहा है।",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "भोजन बैंक एक स्वतंत्र पंजीकृत गैर-लाभकारी चैरिटेबल 501(c)3 संगठन है।",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ]
+        },
         "it": {
           "does": [
             {
@@ -2983,6 +3051,142 @@
             },
             {
               "text": "La banca alimentare è un'organizzazione indipendente, registrata, senza scopo di lucro, benefica 501(c)3.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ]
+        },
+        "ja": {
+          "does": [
+            {
+              "text": "Sumner Community Food Bankは、寄付とボランティア活動を通じて、必要としている近隣の方々に尊厳を持って栄養豊富な食料を提供します。",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "この組織は食料余剰の管理者として機能し、飢餓問題に対する公共の認識を高めます。",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "mission": "Sumner Community Food Bankは、寄付と献身的なボランティアの活動を通じて、必要としている近隣の方々に尊厳を持って栄養豊富な食料を提供する非営利組織です。私たちの使命は、食料余剰の適切な管理者となり、地域の飢餓問題に対する公共の認識を高めることでもあります。",
+          "does_not": [
+            {
+              "text": "この組織は誰も排除せず、さまざまな個人的特性に関係なく支援を提供します。",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "strengths": [
+            {
+              "text": "Sumner Community Food Bankは1985年から地域にサービスを提供しています。",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "このフードバンクは、独立した登録非営利慈善団体（501(c)3）です。",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ]
+        },
+        "pt": {
+          "does": [
+            {
+              "text": "O Sumner Community Food Bank fornece alimentos nutritivos com dignidade aos vizinhos necessitados por meio de doações e trabalho voluntário.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "A organização atua como administradora dos excedentes de alimentos e aumenta a conscientização pública sobre questões de fome.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "mission": "O Sumner Community Food Bank é uma organização sem fins lucrativos que fornece alimentos nutritivos com dignidade aos nossos vizinhos necessitados por meio de doações e do trabalho de voluntários dedicados. Nossa missão também é ser bons administradores dos excedentes de alimentos e aumentar a conscientização pública sobre questões de fome em nossa comunidade.",
+          "does_not": [
+            {
+              "text": "A organização não recusa ninguém e fornece assistência independentemente de diversas características pessoais.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "strengths": [
+            {
+              "text": "O Sumner Community Food Bank atende a comunidade desde 1985.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "O banco de alimentos é uma organização independente registrada sem fins lucrativos, beneficente 501(c)3.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ]
+        },
+        "ru": {
+          "does": [
+            {
+              "text": "Sumner Community Food Bank предоставляет питательную еду с достоинством соседям, нуждающимся, через пожертвования и волонтёрскую работу.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "Организация выступает в роли хранителя пищевых излишков и повышает общественную осведомлённость о проблемах голода.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "mission": "Sumner Community Food Bank — некоммерческая организация, которая предоставляет питательную еду с достоинством нашим соседям, нуждающимся, через пожертвования и работу преданных волонтёров. Наша миссия также заключается в том, чтобы быть хорошими хранителями пищевых излишков и повышать общественную осведомлённость о проблемах голода в нашем сообществе.",
+          "does_not": [
+            {
+              "text": "Организация не отказывает никому и предоставляет помощь независимо от различных личных характеристик.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "strengths": [
+            {
+              "text": "Sumner Community Food Bank обслуживает сообщество с 1985 года.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "Продовольственный банк является независимой зарегистрированной некоммерческой благотворительной организацией 501(c)3.",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ]
+        },
+        "zh": {
+          "does": [
+            {
+              "text": "Sumner Community Food Bank 通过捐赠和志愿者工作，为有需要的邻居提供有尊严的营养食品。",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "该组织充当食品盈余的管理者，并提升公众对饥饿问题的认识。",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "mission": "Sumner Community Food Bank 是一个非营利组织，通过捐赠和敬业志愿者的工作，为有需要的邻居提供有尊严的营养食品。我们的使命还包括成为食品盈余的良好管理者，并提升社区对饥饿问题的公众意识。",
+          "does_not": [
+            {
+              "text": "该组织不拒绝任何人，并在不考虑各种个人特征的情况下提供帮助。",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            }
+          ],
+          "strengths": [
+            {
+              "text": "Sumner Community Food Bank 自 1985 年起为社区服务。",
+              "source": "https://www.sumnerfoodbank.org/copy-of-about",
+              "by_org": true
+            },
+            {
+              "text": "该食品银行是一个独立注册的非营利慈善 501(c)3 组织。",
               "source": "https://www.sumnerfoodbank.org/copy-of-about",
               "by_org": true
             }
@@ -9682,15 +9886,45 @@
           "does_not": [],
           "strengths": []
         },
+        "es": {
+          "does": [],
+          "mission": "La misión de Greater Lansing Food Bank es asociarse para aliviar el hambre una comida a la vez, y crear un futuro donde todos tengan acceso a alimentos nutritivos.",
+          "does_not": [],
+          "strengths": []
+        },
         "fr": {
           "does": [],
           "mission": "La mission de Greater Lansing Food Bank est de s'associer pour soulager la faim un repas à la fois, afin de créer un avenir où chacun a accès à une nourriture nourrissante.",
           "does_not": [],
           "strengths": []
         },
+        "hi": {
+          "does": [],
+          "mission": "Greater Lansing Food Bank का मिशन है साझेदारी करके एक समय में एक भोजन से भूख को कम करना, एक ऐसा भविष्य बनाना जहाँ हर किसी को पोषक भोजन तक पहुँच हो।",
+          "does_not": [],
+          "strengths": []
+        },
         "it": {
           "does": [],
           "mission": "La missione di Greater Lansing Food Bank è collaborare per alleviare la fame un pasto alla volta, per creare un futuro in cui tutti abbiano accesso a cibo nutriente.",
+          "does_not": [],
+          "strengths": []
+        },
+        "pt": {
+          "does": [],
+          "mission": "Greater Lansing Food Bank's mission é fazer parceria para aliviar a fome uma refeição de cada vez, para criar um futuro onde todos tenham acesso a alimentos nutritivos.",
+          "does_not": [],
+          "strengths": []
+        },
+        "ru": {
+          "does": [],
+          "mission": "Миссия Greater Lansing Food Bank — сотрудничать, чтобы облегчить голод по одной порции за раз, создать будущее, в котором каждый имеет доступ к питательной еде.",
+          "does_not": [],
+          "strengths": []
+        },
+        "zh": {
+          "does": [],
+          "mission": "Greater Lansing Food Bank的使命是合作，以一次一餐的方式缓解饥饿，创造一个每个人都能获得营养食物的未来。",
           "does_not": [],
           "strengths": []
         }
@@ -15287,9 +15521,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2421,
+    "ai_calls": 2435,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 15.284954,
+    "ai_value_offered_usd": 15.300841,
     "candidates_examined": 119,
     "candidates_discarded": 63
   },
