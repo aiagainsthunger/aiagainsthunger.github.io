@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:04:46.813213+00:00",
+  "generated_at": "2026-12-02T02:04:06.527782+00:00",
   "projects": [
     {
       "slug": "support-east-hampton-food-pantry-inc-against-hunger-5988",
@@ -12815,6 +12815,45 @@
               "by_org": true
             }
           ]
+        },
+        "zh": {
+          "does": [
+            {
+              "text": "在过去的43 years里，University District Food Bank帮助防止西雅图东北社区的饥饿。",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "每周，家庭收到他们在家准备营养均衡餐食所需的杂货。",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "送餐上门项目为homebound seniors提供服务，背包项目在学校餐食不可用的weekend为kids提供健康的餐点和零食。",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            }
+          ],
+          "mission": "在过去的43 years里，University District Food Bank帮助防止西雅图东北社区的饥饿。每周，家庭收到他们在家准备营养均衡餐食所需的杂货。我们始终是City of Seattle最繁忙的食品银行之一。我们的送餐上门项目为homebound seniors提供服务，我们的背包项目在学校餐食不可用的weekend为kids提供健康的餐点和零食。",
+          "does_not": [
+            {
+              "text": "该组织主要为特定邮政编码的社区成员提供服务，包括98102、98103、98105、98112、98115和98125。",
+              "source": "https://www.udistrictfoodbank.org/",
+              "by_org": true
+            }
+          ],
+          "strengths": [
+            {
+              "text": "在过去的43 years里，University District Food Bank帮助防止西雅图东北社区的饥饿。",
+              "source": "https://www.charitynavigator.org/ein/911224834",
+              "by_org": false
+            },
+            {
+              "text": "July 2016，University District Food Bank从University Christian Church搬入新址，该新址与49套affordable housing apartments和一个job skills training coffee shop共享。",
+              "source": "https://www.udistrictfoodbank.org/whoweare",
+              "by_org": true
+            }
+          ]
         }
       },
       "safety": {
@@ -15217,9 +15256,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2483,
+    "ai_calls": 2495,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 15.532704,
+    "ai_value_offered_usd": 15.612389,
     "candidates_examined": 124,
     "candidates_discarded": 68
   },
