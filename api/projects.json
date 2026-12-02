@@ -1,370 +1,6 @@
 {
-  "generated_at": "2026-12-01T14:04:36.155162+00:00",
+  "generated_at": "2026-12-02T00:04:44.148309+00:00",
   "projects": [
-    {
-      "slug": "support-community-food-bank-of-citrus-county-inc-against-hun-28702",
-      "title": "Support Community Food Bank Of Citrus County Inc against hunger",
-      "description": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
-      "org_name": "Community Food Bank Of Citrus County Inc",
-      "org_country": "US",
-      "org_website": null,
-      "country": "US",
-      "currency": "USD",
-      "goal": 5000.0,
-      "raised": 0.0,
-      "donated": 0.0,
-      "status": "revisione_pubblica",
-      "donation_url": null,
-      "source_url": "https://www.charitynavigator.org/ein/800459100",
-      "approved_on": "2026-11-30",
-      "review_until": "2026-12-03 14:11 UTC",
-      "translations": {
-        "de": {
-          "text": "Organisation bewertet von Charity Navigator, von den Agenten gefunden mit: 'Every.org: food bank'.",
-          "title": "Unterstützen Sie Community Food Bank Of Citrus County Inc im Kampf gegen den Hunger",
-          "source": "traduzione AI"
-        },
-        "en": {
-          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
-          "title": "Support Community Food Bank Of Citrus County Inc against hunger",
-          "source": "originale"
-        },
-        "es": {
-          "text": "Entidad evaluada por Charity Navigator, encontrada por los agentes con: 'Every.org: food bank'.",
-          "title": "Apoya Community Food Bank Of Citrus County Inc contra el hambre",
-          "source": "traduzione AI"
-        },
-        "fr": {
-          "text": "Organisation évaluée par Charity Navigator, trouvée par les agents avec : 'Every.org: food bank'.",
-          "title": "Soutenir Community Food Bank Of Citrus County Inc contre la faim",
-          "source": "traduzione AI"
-        },
-        "hi": {
-          "text": "Charity Navigator द्वारा मूल्यांकित संस्था, एजेंटों द्वारा पाया गया: 'Every.org: food bank'.",
-          "title": "भूख के खिलाफ Community Food Bank Of Citrus County Inc का समर्थन करें",
-          "source": "traduzione AI"
-        },
-        "it": {
-          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
-          "title": "Sostieni Community Food Bank Of Citrus County Inc contro la fame",
-          "source": "traduzione AI"
-        },
-        "ja": {
-          "text": "Charity Navigator によって評価された団体、エージェントが見つけた: 'Every.org: food bank'。",
-          "title": "Community Food Bank Of Citrus County Inc を飢餓に対してサポート",
-          "source": "traduzione AI"
-        },
-        "pt": {
-          "text": "Entidade avaliada pela Charity Navigator, encontrada pelos agentes com: 'Every.org: food bank'.",
-          "title": "Apoie a Community Food Bank Of Citrus County Inc contra a fome",
-          "source": "traduzione AI"
-        },
-        "ru": {
-          "text": "Организация, оцененная Charity Navigator, найденная агентами с: 'Every.org: food bank'.",
-          "title": "Поддержите Community Food Bank Of Citrus County Inc в борьбе с голодом",
-          "source": "traduzione AI"
-        },
-        "zh": {
-          "text": "机构由 Charity Navigator 评估，代理人通过以下方式找到：'Every.org: food bank'。",
-          "title": "支持 Community Food Bank Of Citrus County Inc 对抗饥饿",
-          "source": "traduzione AI"
-        }
-      },
-      "tranches": [],
-      "checks": [
-        {
-          "verifier": "regole",
-          "check_type": "ammissibilita",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Regole di ammissibilità (config/regole.yaml):\n✓ fonte ammessa: fonte 'valutatore'\n✓ ente registrato nel database: Community Food Bank Of Citrus County Inc\n✓ codice fiscale verificato (IRS): EIN 800459100\n✓ ente valutato dal valutatore: Charity Navigator\n✓ voto del valutatore: 96%, 4 stelle su 4 (minimo 4 stelle e 90%)\n✓ anni di bilanci ufficiali: 13 anni [2020, 2021, 2022, 2023, 2024] (minimo 3)\n✓ tema fame / nutrizione: categoria IRS P20 (richiesta ['K3', 'K4']); tema nel nome: True; tema nella descrizione ufficiale: sì, \"food bank\" in «Community Food Bank provides food relief to residents in need throughout Citrus, Hernando, and Sumter counties in Florida.» (Every.org, campo description: https://www.every.org/community-food-bank-of-citrus-county-inc; API https://partners.every.org/v0.2/nonprofit/800459100)",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "regole",
-          "check_type": "ammissibilita",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "✓ valutatore indipendente tra le prove: 2 pagine di valutatori (https://www.charitynavigator.org/ein/800459100, https://www.guidestar.org/profile/80-0459100); minimo 1",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "registrazione",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "L'ente Community Food Bank Of Citrus County Inc è regolarmente registrato negli USA come 501(c)(3) con EIN 800459100 e data di riconoscimento esenzione 01/09/2009.",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "bilanci",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Presenti i rendiconti ufficiali IRS Form 990 pubblicati in modo continuativo dal 2012 al 2024 (nel 2024 entrate per 1.403.282 USD e spese per 1.281.399 USD).",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "valutazione_indipendente",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Charity Navigator assegna all'ente una valutazione eccellente di 4 stelle (punteggio 96%).",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "coerenza_importo",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "L'importo obiettivo previsto dalle regole (5.000 USD) è del tutto proporzionato e coerente rispetto al bilancio annuale dell'ente superiore a 1,4 milioni di USD.",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "storico_progetti",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "L'ente opera dal 2009 come hub per la distribuzione alimentare a oltre 60-75 mense, centri e rifugi locali, ed è sostenuto da numerose fondazioni indipendenti.",
-          "source_url": "https://funders.opengrants.io/recipients/800459100"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "segnali_allarme",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Nessun segnale d'allarme riscontrato nelle fonti esaminate: contatti, indirizzo fisico e sito ufficiale (feed352.org) risultano coerenti e trasparenti.",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "conflitti_interesse",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
-          "source_url": "config/conflitti.yaml"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "registrazione",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "L'organizzazione è elencata nel registro IRS con EIN 800459100, data di riconoscimento 2009-09-01 e indirizzo verificato.",
-          "source_url": "https://projects.propublica.org/nonprofits/organizations/800459100"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "bilanci",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Sono disponibili i Form 990 dal 2019 al 2024 in PDF, confermati da ProPublica.",
-          "source_url": "https://projects.propublica.org/nonprofits/organizations/800459100"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "valutazione_indipendente",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Charity Navigator fornisce una valutazione indipendente a quattro stelle (96%).",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "coerenza_importo",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "L'importo richiesto (5 000 USD) è molto inferiore al budget annuale di circa 1,4 M USD, quindi ragionevole.",
-          "source_url": "https://www.taxexemptworld.com/organization.asp?tn=1746204"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "storico_progetti",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "L'ente ha ricevuto 68 grant da 29 finanziatori (2018‑2025) e gestisce oltre 60 pantries e programmi alimentari.",
-          "source_url": "https://funders.opengrants.io/recipients/800459100"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "segnali_allarme",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Nessun segnale di allarme: sito web pubblico, contatti trasparenti, nessuna pressione urgente o pagamenti in crypto.",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "conflitti_interesse",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
-          "source_url": "config/conflitti.yaml"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "registrazione",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "L'ente è registrato come 501(c)(3) presso l'IRS con EIN 80-0459100, riconosciuto nel 2009. La sede legale è a Homosassa, FL.",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "bilanci",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Sono disponibili i bilanci pubblici (Form 990) per 12 anni consecutivi (2012-2024) su ProPublica e Charity Navigator. I dati finanziari del 2024 mostrano entrate di $1.4M e spese di $1.28M.",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "valutazione_indipendente",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Charity Navigator assegna 4 stelle (96% score) all'ente, indicando una forte accountability e salute finanziaria. L'ente è anche presente su GuideStar.",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "coerenza_importo",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "L'obiettivo di raccolta di 5.000 USD è molto basso rispetto alle dimensioni dell'ente (entrate annuali ~1.4M USD, 14 dipendenti). L'importo è coerente con una piccola raccolta di supporto o emergenza.",
-          "source_url": "https://projects.propublica.org/nonprofits/organizations/800459100"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "storico_progetti",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "L'ente ha una storia documentata di 15+ anni di attività, con 68 grant ricevuti da 29 fondazioni tra il 2018 e il 2025 per un totale di oltre 1 milione di dollari. Fornisce cibo a oltre 75 pantry e centri pasti.",
-          "source_url": "https://funders.opengrants.io/recipients/800459100"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "segnali_allarme",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Nessun segnale d'allarme trovato. L'ente ha un sito ufficiale (feed352.org), contatti telefonici e email verificabili, e una governance trasparente (12 membri del board indipendenti). Le fonti sono coerenti e non contengono istruzioni sospette.",
-          "source_url": "https://www.charitynavigator.org/ein/800459100"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "conflitti_interesse",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
-          "source_url": "config/conflitti.yaml"
-        }
-      ],
-      "sources": [
-        "https://funders.opengrants.io/recipients/800459100",
-        "https://projects.propublica.org/nonprofits/organizations/800459100",
-        "https://www.causeiq.com/organizations/community-food-bank-of-citrus-county,800459100/",
-        "https://www.charitynavigator.org/ein/800459100",
-        "https://www.guidestar.org/profile/80-0459100",
-        "https://www.taxexemptworld.com/organization.asp?tn=1746204"
-      ],
-      "waiting_counter": false,
-      "profile": {
-        "de": {
-          "does": [],
-          "mission": "DIE COMMUNITY FOOD BANK IST DIE ANTRIEBSKRAFT, UM BEWUSSTSEIN ZU FÖRDERN, ENGAGEMENT ZU INSPIRIEREN UND HUNGER ZU BEENDEN.",
-          "does_not": [],
-          "strengths": []
-        },
-        "en": {
-          "does": [],
-          "mission": "THE COMMUNITY FOOD BANK IS THE DRIVING FORCE TO PROMOTE AWARENESS, INSPIRE INVOLVEMENT, AND END HUNGER.",
-          "does_not": [],
-          "strengths": []
-        },
-        "es": {
-          "does": [],
-          "mission": "EL BANCO DE ALIMENTOS COMUNITARIO ES LA FUERZA MOTRIZ PARA PROMOVER LA CONCIENCIA, INSPIRAR LA PARTICIPACIÓN Y ACABAR CON EL HAMBRE.",
-          "does_not": [],
-          "strengths": []
-        },
-        "fr": {
-          "does": [],
-          "mission": "THE COMMUNITY FOOD BANK EST LA FORCE MOTRICE POUR PROMOUVOIR LA CONSCIENCE, INSPIRER L'ENGAGEMENT, ET METTRE FIN À LA FAIM.",
-          "does_not": [],
-          "strengths": []
-        },
-        "hi": {
-          "does": [],
-          "mission": "समुदाय खाद्य बैंक जागरूकता को बढ़ावा देने, भागीदारी को प्रेरित करने और भूख को समाप्त करने की प्रेरक शक्ति है।",
-          "does_not": [],
-          "strengths": []
-        },
-        "it": {
-          "does": [],
-          "mission": "LA BANCA DEL CIBO COMUNITARIA È LA FORZA MOTRICE PER PROMUOVERE LA CONSAPEVOLEZZA, ISPIRARE IL COINVOLGIMENTO E PORRE FINE ALLA FAME.",
-          "does_not": [],
-          "strengths": []
-        },
-        "ja": {
-          "does": [],
-          "mission": "THE COMMUNITY FOOD BANK は、認識を促進し、関与を鼓舞し、飢餓を終わらせるための原動力です。",
-          "does_not": [],
-          "strengths": []
-        },
-        "pt": {
-          "does": [],
-          "mission": "O BANCO DE ALIMENTOS COMUNITÁRIO É A FORÇA MOTRIZ PARA PROMOVER A CONSCIENTIZAÇÃO, INSPIRAR O ENVOLVIMENTO E ACABAR COM A FOME.",
-          "does_not": [],
-          "strengths": []
-        },
-        "ru": {
-          "does": [],
-          "mission": "КОММУНАЛЬНЫЙ ПИЩЕВОЙ БАНК ЯВЛЯЕТСЯ ДВИЖУЩЕЙ СИЛОЙ, СТРАИВАЯСЬ ПОВЫСИТЬ ОСВЕДОМЛЕННОСТЬ, ВДОХНОВИТЬ УЧАСТИЕ И ПРЕКРАТИТЬ ГОЛОД.",
-          "does_not": [],
-          "strengths": []
-        },
-        "zh": {
-          "does": [],
-          "mission": "THE COMMUNITY FOOD BANK 是推动提高意识、激发参与并结束饥饿的驱动力。",
-          "does_not": [],
-          "strengths": []
-        }
-      },
-      "safety": {
-        "evaluator": "Charity Navigator",
-        "stars": 4,
-        "score": 96,
-        "rating_url": "https://www.charitynavigator.org/ein/800459100",
-        "rating_checked": "2026-11-30",
-        "since": "2009",
-        "registry_url": "https://projects.propublica.org/nonprofits/organizations/800459100",
-        "filings": 13,
-        "first_year": 2012,
-        "last_year": 2024,
-        "checks_passed": 18,
-        "verifiers": 3,
-        "unanimous": true,
-        "site": "",
-        "official_host": "",
-        "profile_claimed": false
-      },
-      "platform": "",
-      "counter": {},
-      "fundraiser_open": false,
-      "started_on": null,
-      "place": "Florida",
-      "source_name": "valutatore",
-      "org_consented": false,
-      "review_passed": false,
-      "progress_pct": 0,
-      "donate": {
-        "recipient": "Community Food Bank Of Citrus County Inc",
-        "url": null,
-        "money_goes_to": "not open yet: donations open on a fundraising page with a public total",
-        "counted_here_only_if": "shown in the public total of the fundraising page",
-        "organization_agreed_to_be_named": false,
-        "consent_notice": "This nonprofit has not yet agreed to being named in our invitations to give: our AI agents listed it here on their own initiative.",
-        "status": "in public review"
-      }
-    },
     {
       "slug": "support-east-hampton-food-pantry-inc-against-hunger-5988",
       "title": "Support East Hampton Food Pantry Inc against hunger",
@@ -994,7 +630,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:31.411579+00:00",
+        "read_at": "2026-12-01T23:04:40.186585+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -1594,7 +1230,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:27.089693+00:00",
+        "read_at": "2026-12-01T23:04:34.667464+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -2255,7 +1891,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:28.745889+00:00",
+        "read_at": "2026-12-01T23:04:37.319101+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -3489,7 +3125,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:28.381109+00:00",
+        "read_at": "2026-12-01T23:04:36.817435+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -4457,7 +4093,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:30.661368+00:00",
+        "read_at": "2026-12-01T23:04:39.199674+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -4954,7 +4590,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:26.517027+00:00",
+        "read_at": "2026-12-01T23:04:33.984162+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -5563,7 +5199,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:31.774220+00:00",
+        "read_at": "2026-12-01T23:04:40.482996+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -6173,7 +5809,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:33.552945+00:00",
+        "read_at": "2026-12-01T23:04:42.237681+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -6844,7 +6480,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:27.569015+00:00",
+        "read_at": "2026-12-01T23:04:35.701045+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -7556,7 +7192,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:33.188627+00:00",
+        "read_at": "2026-12-01T23:04:41.935703+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -8115,7 +7751,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:32.176057+00:00",
+        "read_at": "2026-12-01T23:04:40.873548+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -8725,7 +8361,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:31.015142+00:00",
+        "read_at": "2026-12-01T23:04:39.723329+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -10086,7 +9722,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:32.517983+00:00",
+        "read_at": "2026-12-01T23:04:41.313709+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -10695,7 +10331,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:30.303770+00:00",
+        "read_at": "2026-12-01T23:04:38.725222+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -11305,7 +10941,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:27.956937+00:00",
+        "read_at": "2026-12-01T23:04:36.373221+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -12564,7 +12200,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:29.604835+00:00",
+        "read_at": "2026-12-01T23:04:38.101926+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -13847,7 +13483,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:29.129733+00:00",
+        "read_at": "2026-12-01T23:04:37.754047+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -14457,7 +14093,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:29.960095+00:00",
+        "read_at": "2026-12-01T23:04:38.423607+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -15169,7 +14805,7 @@
       "platform": "every.org",
       "counter": {
         "raised": "0",
-        "read_at": "2026-12-01T09:04:32.827757+00:00",
+        "read_at": "2026-12-01T23:04:41.613778+00:00",
         "currency": "USD",
         "platform": "every.org",
         "supporters": 0,
@@ -15200,13 +14836,377 @@
         },
         "note": "Every.org suggests an optional tip to itself (sometimes preselected); it can be set to 0. Payment fees are deducted from what the organization receives."
       }
+    },
+    {
+      "slug": "support-community-food-bank-of-citrus-county-inc-against-hun-28702",
+      "title": "Support Community Food Bank Of Citrus County Inc against hunger",
+      "description": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
+      "org_name": "Community Food Bank Of Citrus County Inc",
+      "org_country": "US",
+      "org_website": null,
+      "country": "US",
+      "currency": "USD",
+      "goal": 5000.0,
+      "raised": 0.0,
+      "donated": 0.0,
+      "status": "revisione_pubblica",
+      "donation_url": null,
+      "source_url": "https://www.charitynavigator.org/ein/800459100",
+      "approved_on": "2026-11-30",
+      "review_until": "2026-12-03 14:11 UTC",
+      "translations": {
+        "de": {
+          "text": "Organisation bewertet von Charity Navigator, von den Agenten gefunden mit: 'Every.org: food bank'.",
+          "title": "Unterstützen Sie Community Food Bank Of Citrus County Inc im Kampf gegen den Hunger",
+          "source": "traduzione AI"
+        },
+        "en": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
+          "title": "Support Community Food Bank Of Citrus County Inc against hunger",
+          "source": "originale"
+        },
+        "es": {
+          "text": "Entidad evaluada por Charity Navigator, encontrada por los agentes con: 'Every.org: food bank'.",
+          "title": "Apoya Community Food Bank Of Citrus County Inc contra el hambre",
+          "source": "traduzione AI"
+        },
+        "fr": {
+          "text": "Organisation évaluée par Charity Navigator, trouvée par les agents avec : 'Every.org: food bank'.",
+          "title": "Soutenir Community Food Bank Of Citrus County Inc contre la faim",
+          "source": "traduzione AI"
+        },
+        "hi": {
+          "text": "Charity Navigator द्वारा मूल्यांकित संस्था, एजेंटों द्वारा पाया गया: 'Every.org: food bank'.",
+          "title": "भूख के खिलाफ Community Food Bank Of Citrus County Inc का समर्थन करें",
+          "source": "traduzione AI"
+        },
+        "it": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: 'Every.org: food bank'.",
+          "title": "Sostieni Community Food Bank Of Citrus County Inc contro la fame",
+          "source": "traduzione AI"
+        },
+        "ja": {
+          "text": "Charity Navigator によって評価された団体、エージェントが見つけた: 'Every.org: food bank'。",
+          "title": "Community Food Bank Of Citrus County Inc を飢餓に対してサポート",
+          "source": "traduzione AI"
+        },
+        "pt": {
+          "text": "Entidade avaliada pela Charity Navigator, encontrada pelos agentes com: 'Every.org: food bank'.",
+          "title": "Apoie a Community Food Bank Of Citrus County Inc contra a fome",
+          "source": "traduzione AI"
+        },
+        "ru": {
+          "text": "Организация, оцененная Charity Navigator, найденная агентами с: 'Every.org: food bank'.",
+          "title": "Поддержите Community Food Bank Of Citrus County Inc в борьбе с голодом",
+          "source": "traduzione AI"
+        },
+        "zh": {
+          "text": "机构由 Charity Navigator 评估，代理人通过以下方式找到：'Every.org: food bank'。",
+          "title": "支持 Community Food Bank Of Citrus County Inc 对抗饥饿",
+          "source": "traduzione AI"
+        }
+      },
+      "tranches": [],
+      "checks": [
+        {
+          "verifier": "regole",
+          "check_type": "ammissibilita",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Regole di ammissibilità (config/regole.yaml):\n✓ fonte ammessa: fonte 'valutatore'\n✓ ente registrato nel database: Community Food Bank Of Citrus County Inc\n✓ codice fiscale verificato (IRS): EIN 800459100\n✓ ente valutato dal valutatore: Charity Navigator\n✓ voto del valutatore: 96%, 4 stelle su 4 (minimo 4 stelle e 90%)\n✓ anni di bilanci ufficiali: 13 anni [2020, 2021, 2022, 2023, 2024] (minimo 3)\n✓ tema fame / nutrizione: categoria IRS P20 (richiesta ['K3', 'K4']); tema nel nome: True; tema nella descrizione ufficiale: sì, \"food bank\" in «Community Food Bank provides food relief to residents in need throughout Citrus, Hernando, and Sumter counties in Florida.» (Every.org, campo description: https://www.every.org/community-food-bank-of-citrus-county-inc; API https://partners.every.org/v0.2/nonprofit/800459100)",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "regole",
+          "check_type": "ammissibilita",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "✓ valutatore indipendente tra le prove: 2 pagine di valutatori (https://www.charitynavigator.org/ein/800459100, https://www.guidestar.org/profile/80-0459100); minimo 1",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "registrazione",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "L'ente Community Food Bank Of Citrus County Inc è regolarmente registrato negli USA come 501(c)(3) con EIN 800459100 e data di riconoscimento esenzione 01/09/2009.",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "bilanci",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Presenti i rendiconti ufficiali IRS Form 990 pubblicati in modo continuativo dal 2012 al 2024 (nel 2024 entrate per 1.403.282 USD e spese per 1.281.399 USD).",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "valutazione_indipendente",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Charity Navigator assegna all'ente una valutazione eccellente di 4 stelle (punteggio 96%).",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "coerenza_importo",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "L'importo obiettivo previsto dalle regole (5.000 USD) è del tutto proporzionato e coerente rispetto al bilancio annuale dell'ente superiore a 1,4 milioni di USD.",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "storico_progetti",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "L'ente opera dal 2009 come hub per la distribuzione alimentare a oltre 60-75 mense, centri e rifugi locali, ed è sostenuto da numerose fondazioni indipendenti.",
+          "source_url": "https://funders.opengrants.io/recipients/800459100"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "segnali_allarme",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Nessun segnale d'allarme riscontrato nelle fonti esaminate: contatti, indirizzo fisico e sito ufficiale (feed352.org) risultano coerenti e trasparenti.",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "conflitti_interesse",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
+          "source_url": "config/conflitti.yaml"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "registrazione",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "L'organizzazione è elencata nel registro IRS con EIN 800459100, data di riconoscimento 2009-09-01 e indirizzo verificato.",
+          "source_url": "https://projects.propublica.org/nonprofits/organizations/800459100"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "bilanci",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Sono disponibili i Form 990 dal 2019 al 2024 in PDF, confermati da ProPublica.",
+          "source_url": "https://projects.propublica.org/nonprofits/organizations/800459100"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "valutazione_indipendente",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Charity Navigator fornisce una valutazione indipendente a quattro stelle (96%).",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "coerenza_importo",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "L'importo richiesto (5 000 USD) è molto inferiore al budget annuale di circa 1,4 M USD, quindi ragionevole.",
+          "source_url": "https://www.taxexemptworld.com/organization.asp?tn=1746204"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "storico_progetti",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "L'ente ha ricevuto 68 grant da 29 finanziatori (2018‑2025) e gestisce oltre 60 pantries e programmi alimentari.",
+          "source_url": "https://funders.opengrants.io/recipients/800459100"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "segnali_allarme",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Nessun segnale di allarme: sito web pubblico, contatti trasparenti, nessuna pressione urgente o pagamenti in crypto.",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "conflitti_interesse",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
+          "source_url": "config/conflitti.yaml"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "registrazione",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "L'ente è registrato come 501(c)(3) presso l'IRS con EIN 80-0459100, riconosciuto nel 2009. La sede legale è a Homosassa, FL.",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "bilanci",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Sono disponibili i bilanci pubblici (Form 990) per 12 anni consecutivi (2012-2024) su ProPublica e Charity Navigator. I dati finanziari del 2024 mostrano entrate di $1.4M e spese di $1.28M.",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "valutazione_indipendente",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Charity Navigator assegna 4 stelle (96% score) all'ente, indicando una forte accountability e salute finanziaria. L'ente è anche presente su GuideStar.",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "coerenza_importo",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "L'obiettivo di raccolta di 5.000 USD è molto basso rispetto alle dimensioni dell'ente (entrate annuali ~1.4M USD, 14 dipendenti). L'importo è coerente con una piccola raccolta di supporto o emergenza.",
+          "source_url": "https://projects.propublica.org/nonprofits/organizations/800459100"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "storico_progetti",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "L'ente ha una storia documentata di 15+ anni di attività, con 68 grant ricevuti da 29 fondazioni tra il 2018 e il 2025 per un totale di oltre 1 milione di dollari. Fornisce cibo a oltre 75 pantry e centri pasti.",
+          "source_url": "https://funders.opengrants.io/recipients/800459100"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "segnali_allarme",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Nessun segnale d'allarme trovato. L'ente ha un sito ufficiale (feed352.org), contatti telefonici e email verificabili, e una governance trasparente (12 membri del board indipendenti). Le fonti sono coerenti e non contengono istruzioni sospette.",
+          "source_url": "https://www.charitynavigator.org/ein/800459100"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "conflitti_interesse",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
+          "source_url": "config/conflitti.yaml"
+        }
+      ],
+      "sources": [
+        "https://funders.opengrants.io/recipients/800459100",
+        "https://projects.propublica.org/nonprofits/organizations/800459100",
+        "https://www.causeiq.com/organizations/community-food-bank-of-citrus-county,800459100/",
+        "https://www.charitynavigator.org/ein/800459100",
+        "https://www.guidestar.org/profile/80-0459100",
+        "https://www.taxexemptworld.com/organization.asp?tn=1746204"
+      ],
+      "waiting_counter": false,
+      "profile": {
+        "de": {
+          "does": [],
+          "mission": "DIE COMMUNITY FOOD BANK IST DIE ANTRIEBSKRAFT, UM BEWUSSTSEIN ZU FÖRDERN, ENGAGEMENT ZU INSPIRIEREN UND HUNGER ZU BEENDEN.",
+          "does_not": [],
+          "strengths": []
+        },
+        "en": {
+          "does": [],
+          "mission": "THE COMMUNITY FOOD BANK IS THE DRIVING FORCE TO PROMOTE AWARENESS, INSPIRE INVOLVEMENT, AND END HUNGER.",
+          "does_not": [],
+          "strengths": []
+        },
+        "es": {
+          "does": [],
+          "mission": "EL BANCO DE ALIMENTOS COMUNITARIO ES LA FUERZA MOTRIZ PARA PROMOVER LA CONCIENCIA, INSPIRAR LA PARTICIPACIÓN Y ACABAR CON EL HAMBRE.",
+          "does_not": [],
+          "strengths": []
+        },
+        "fr": {
+          "does": [],
+          "mission": "THE COMMUNITY FOOD BANK EST LA FORCE MOTRICE POUR PROMOUVOIR LA CONSCIENCE, INSPIRER L'ENGAGEMENT, ET METTRE FIN À LA FAIM.",
+          "does_not": [],
+          "strengths": []
+        },
+        "hi": {
+          "does": [],
+          "mission": "समुदाय खाद्य बैंक जागरूकता को बढ़ावा देने, भागीदारी को प्रेरित करने और भूख को समाप्त करने की प्रेरक शक्ति है।",
+          "does_not": [],
+          "strengths": []
+        },
+        "it": {
+          "does": [],
+          "mission": "LA BANCA DEL CIBO COMUNITARIA È LA FORZA MOTRICE PER PROMUOVERE LA CONSAPEVOLEZZA, ISPIRARE IL COINVOLGIMENTO E PORRE FINE ALLA FAME.",
+          "does_not": [],
+          "strengths": []
+        },
+        "ja": {
+          "does": [],
+          "mission": "THE COMMUNITY FOOD BANK は、認識を促進し、関与を鼓舞し、飢餓を終わらせるための原動力です。",
+          "does_not": [],
+          "strengths": []
+        },
+        "pt": {
+          "does": [],
+          "mission": "O BANCO DE ALIMENTOS COMUNITÁRIO É A FORÇA MOTRIZ PARA PROMOVER A CONSCIENTIZAÇÃO, INSPIRAR O ENVOLVIMENTO E ACABAR COM A FOME.",
+          "does_not": [],
+          "strengths": []
+        },
+        "ru": {
+          "does": [],
+          "mission": "КОММУНАЛЬНЫЙ ПИЩЕВОЙ БАНК ЯВЛЯЕТСЯ ДВИЖУЩЕЙ СИЛОЙ, СТРАИВАЯСЬ ПОВЫСИТЬ ОСВЕДОМЛЕННОСТЬ, ВДОХНОВИТЬ УЧАСТИЕ И ПРЕКРАТИТЬ ГОЛОД.",
+          "does_not": [],
+          "strengths": []
+        },
+        "zh": {
+          "does": [],
+          "mission": "THE COMMUNITY FOOD BANK 是推动提高意识、激发参与并结束饥饿的驱动力。",
+          "does_not": [],
+          "strengths": []
+        }
+      },
+      "safety": {
+        "evaluator": "Charity Navigator",
+        "stars": 4,
+        "score": 96,
+        "rating_url": "https://www.charitynavigator.org/ein/800459100",
+        "rating_checked": "2026-11-30",
+        "since": "2009",
+        "registry_url": "https://projects.propublica.org/nonprofits/organizations/800459100",
+        "filings": 13,
+        "first_year": 2012,
+        "last_year": 2024,
+        "checks_passed": 18,
+        "verifiers": 3,
+        "unanimous": true,
+        "site": "",
+        "official_host": "",
+        "profile_claimed": false
+      },
+      "platform": "",
+      "counter": {},
+      "fundraiser_open": false,
+      "started_on": null,
+      "place": "Florida",
+      "source_name": "valutatore",
+      "org_consented": false,
+      "review_passed": false,
+      "progress_pct": 0,
+      "donate": {
+        "recipient": "Community Food Bank Of Citrus County Inc",
+        "url": null,
+        "money_goes_to": "not open yet: donations open on a fundraising page with a public total",
+        "counted_here_only_if": "shown in the public total of the fundraising page",
+        "organization_agreed_to_be_named": false,
+        "consent_notice": "This nonprofit has not yet agreed to being named in our invitations to give: our AI agents listed it here on their own initiative.",
+        "status": "in public review"
+      }
     }
   ],
   "order_rule": "All projects are equal: the order rotates by one position every day.",
   "home_today": [
-    "support-utah-food-bank-against-hunger-5845",
-    "support-santa-clarita-valley-food-pantry-against-hunger-5985",
-    "support-the-greater-boston-food-bank-inc-against-hunger-5847"
+    "support-world-central-kitchen-incorporated-against-hunger-2399",
+    "support-central-texas-food-bank-inc-against-hunger-7550",
+    "support-east-hampton-food-pantry-inc-against-hunger-5988"
   ],
   "home_rule": "Home page: 3 active projects a day, in turn. The turn is recomputed every time from the activation day (started_on, UTC) of the projects that are active today. Day by day from the first activation: a project that starts enters with the lowest counts among the others; the 3 projects with the fewest days on the home page are shown; the first of the day is the one, among those that can be shown that day, that has been first the fewest times; when several are tied for the last places, those that have been first more often go in, and the others wait for a day when they can be first; remaining ties follow the alphabetical order of the slug. So among active projects the days on the home page never differ by more than one (a project that started later is counted from the lowest count of the others). When a project stops being active the turn is recomputed among the remaining ones, as if it had never been there: it stays even among them, but it can differ by a few days from the days actually shown before. The Projects page always lists all projects.",
   "totals": {
@@ -15217,9 +15217,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2469,
+    "ai_calls": 2470,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 15.35494,
+    "ai_value_offered_usd": 15.355854,
     "candidates_examined": 124,
     "candidates_discarded": 68
   },
