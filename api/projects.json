@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:04:39.415978+00:00",
+  "generated_at": "2026-12-03T01:04:39.050079+00:00",
   "projects": [
     {
       "slug": "support-maryland-food-bank-inc-against-hunger-938",
@@ -14668,9 +14668,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2505,
+    "ai_calls": 2518,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 15.65625,
+    "ai_value_offered_usd": 15.68917,
     "candidates_examined": 125,
     "candidates_discarded": 69
   },
