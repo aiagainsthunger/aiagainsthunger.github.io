@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:05:02.618494+00:00",
+  "generated_at": "2026-12-04T13:06:11.302447+00:00",
   "projects": [
     {
       "slug": "support-world-central-kitchen-incorporated-against-hunger-2399",
@@ -12030,9 +12030,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2532,
+    "ai_calls": 2535,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 15.818618,
+    "ai_value_offered_usd": 15.842618,
     "candidates_examined": 125,
     "candidates_discarded": 69
   },
