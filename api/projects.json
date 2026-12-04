@@ -1,667 +1,6 @@
 {
-  "generated_at": "2026-12-03T20:04:42.027480+00:00",
+  "generated_at": "2026-12-04T00:04:37.108386+00:00",
   "projects": [
-    {
-      "slug": "support-utah-food-bank-against-hunger-5845",
-      "title": "Support Utah Food Bank against hunger",
-      "description": "Ente valutato da Charity Navigator, trovato dagli agenti con: \"riesame dell'equilibrio geografico (in pausa dal 2026-11-09)\".",
-      "org_name": "Utah Food Bank",
-      "org_country": "US",
-      "org_website": "https://utahfoodbank.org/",
-      "country": "US",
-      "currency": "USD",
-      "goal": 5000.0,
-      "raised": 0.0,
-      "donated": 0.0,
-      "status": "attiva",
-      "donation_url": "https://www.every.org/utah-food-bank/f/ai-against-hunger-for",
-      "source_url": "https://www.charitynavigator.org/ein/870212453",
-      "approved_on": "2026-11-13",
-      "review_until": null,
-      "translations": {
-        "de": {
-          "text": "Organisation bewertet von Charity Navigator, gefunden von den Agenten mit: \"Geografische Gleichgewichtsprüfung (pausiert seit 2026-11-09)\".",
-          "title": "Unterstützen Sie Utah Food Bank im Kampf gegen den Hunger",
-          "source": "traduzione AI"
-        },
-        "en": {
-          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: \"riesame dell'equilibrio geografico (in pausa dal 2026-11-09)\".",
-          "title": "Support Utah Food Bank against hunger",
-          "source": "originale"
-        },
-        "es": {
-          "text": "Entidad evaluada por Charity Navigator, encontrada por los agentes con: \"revisión del equilibrio geográfico (en pausa desde el 2026-11-09)\".",
-          "title": "Apoya a Utah Food Bank contra el hambre",
-          "source": "traduzione AI"
-        },
-        "fr": {
-          "text": "Organisation évaluée par Charity Navigator, trouvée par les agents avec : \"réexamen de l'équilibre géographique (en pause depuis le 2026-11-09)\"",
-          "title": "Soutenez Utah Food Bank contre la faim",
-          "source": "traduzione AI"
-        },
-        "hi": {
-          "text": "Charity Navigator द्वारा मूल्यांकित संस्था, एजेंटों द्वारा पाया गया: \"भौगोलिक संतुलन की पुनःजाँच (2026-11-09 से विराम में)\".",
-          "title": "Utah Food Bank का समर्थन भूख के खिलाफ",
-          "source": "traduzione AI"
-        },
-        "it": {
-          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: \"riesame dell'equilibrio geografico (in pausa dal 2026-11-09)\".",
-          "title": "Sostieni Utah Food Bank contro la fame",
-          "source": "traduzione AI"
-        },
-        "ja": {
-          "text": "Charity Navigator によって評価された団体、エージェントが次で見つけた: \"地理的バランスの再検討（2026-11-09 から一時停止中）\".",
-          "title": "Utah Food Bank を飢餓から支援する",
-          "source": "traduzione AI"
-        },
-        "pt": {
-          "text": "Entidade avaliada pela Charity Navigator, encontrada pelos agentes com: \"revisão do equilíbrio geográfico (em pausa desde 2026-11-09)\".",
-          "title": "Apoie a Utah Food Bank contra a fome",
-          "source": "traduzione AI"
-        },
-        "ru": {
-          "text": "Организация, оцененная Charity Navigator, найденная агентами с: \"пересмотр географического баланса (приостановлен с 2026-11-09)\".",
-          "title": "Поддержите Utah Food Bank в борьбе с голодом",
-          "source": "traduzione AI"
-        },
-        "zh": {
-          "text": "组织经 Charity Navigator 评估，由代理人发现，带有：“地理平衡重新审查（自 2026-11-09 起暂停）”。",
-          "title": "支持 Utah Food Bank 对抗饥饿",
-          "source": "traduzione AI"
-        }
-      },
-      "tranches": [
-        {
-          "number": 1,
-          "goal": 2000.0,
-          "status": "aperta"
-        }
-      ],
-      "checks": [
-        {
-          "verifier": "regole",
-          "check_type": "ammissibilita",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Regole di ammissibilità (config/regole.yaml):\n✓ fonte ammessa: fonte 'valutatore'\n✓ ente registrato nel database: Utah Food Bank\n✓ codice fiscale verificato (IRS): EIN 870212453\n✓ ente valutato dal valutatore: Charity Navigator\n✓ voto del valutatore: 96%, 4 stelle su 4 (minimo 4 stelle e 90%)\n✓ anni di bilanci ufficiali: 13 anni [2019, 2020, 2021, 2022, 2023] (minimo 3)\n✓ tema fame / nutrizione: categoria IRS - (richiesta ['K3', 'K4']); tema nel nome: True; tema nella descrizione ufficiale: sì, \"hunger\" in «Fighting Hunger Statewide» (Every.org, campo description: https://www.every.org/utah-food-bank; API https://partners.every.org/v0.2/nonprofit/870212453)",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "regole",
-          "check_type": "ammissibilita",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "✓ valutatore indipendente tra le prove: 1 pagine di valutatori (https://www.charitynavigator.org/ein/870212453); minimo 1",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "registrazione",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "L'ente Utah Food Bank risulta regolarmente registrato negli Stati Uniti con EIN 870212453 e riconoscimento esenzione 501(c)(3) dal 1959.",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "bilanci",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Sono disponibili i bilanci pubblici Form 990 degli ultimi anni, inclusi i dati relativi al 2023, 2022 e precedenti.",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "valutazione_indipendente",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "L'ente è valutato positivamente da Charity Navigator con il massimo riconoscimento di 4 stelle (96%).",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "coerenza_importo",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "L'obiettivo di raccolta di 5000 USD è estremamente contenuto e del tutto coerente con la dimensione e il volume di bilancio dell'ente (entrate annue superiori a 140 milioni di dollari).",
-          "source_url": "https://projects.propublica.org/nonprofits/organizations/870212453"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "storico_progetti",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "L'ente ha una lunga e documentata storia di attività nella distribuzione alimentare e nel contrasto alla fame nello Utah a partire dal 1904.",
-          "source_url": "https://www.utahfoodbank.org/about/financial-information/"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "segnali_allarme",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Non sono stati riscontrati segnali d'allarme riguardanti l'ente; le notizie correlate riguardano una positiva fornitura di beni alimentari tramite accordi legali e le ricerche non mostrano criticità a carico dell'organizzazione.",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier",
-          "check_type": "conflitti_interesse",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
-          "source_url": "config/conflitti.yaml"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "registrazione",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "L'ente è registrato come 501(c)(3) con EIN 870212453, presente nel registro IRS e su Charity Navigator.",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "bilanci",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Sono disponibili i moduli 990 dal 2018 al 2023 su ProPublica, dimostrando bilanci pubblici recenti.",
-          "source_url": "https://projects.propublica.org/nonprofits/organizations/870212453"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "valutazione_indipendente",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Charity Navigator, valutatore indipendente, assegna a Utah Food Bank 4 stelle (96%).",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "coerenza_importo",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "L'importo richiesto è 5.000 USD, molto inferiore ai ricavi annuali di oltre 140 M USD (2023), quindi ragionevole.",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "storico_progetti",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "Il sito ufficiale descrive la storia dell'ente, la distribuzione di 57,8 milioni di pasti e numerosi programmi, confermando progetti precedenti.",
-          "source_url": "https://www.utahfoodbank.org/about/financial-information/"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "segnali_allarme",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Nessun segnale di allarme rilevato: le notizie trovate sono positive (donazione di uova) o non riguardano l'ente.",
-          "source_url": "https://www.linkedin.com/posts/derekbrownutah_its-not-everyday-that-an-antitrust-settlement-activity-7513033072892825600-1Vkz"
-        },
-        {
-          "verifier": "verifier_b",
-          "check_type": "conflitti_interesse",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
-          "source_url": "config/conflitti.yaml"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "registrazione",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "L'ente Utah Food Bank è registrato come organizzazione 501(c)(3) con EIN 870212453, riconosciuto dall'IRS dal 1959. La sede è a Salt Lake City, UT.",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "bilanci",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Sono disponibili i bilanci pubblici (Form 990) per gli ultimi 13 anni (2011-2023) su ProPublica Nonprofit Explorer. Il sito dell'ente pubblica inoltre informazioni finanziarie trasparenti.",
-          "source_url": "https://projects.propublica.org/nonprofits/organizations/870212453"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "valutazione_indipendente",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Charity Navigator assegna 4 stelle su 4 (96% di punteggio) e completa tutti i 4 beacon di valutazione (Accountability & Finance, Impact & Measurement, Leadership & Planning, Culture & Compensation).",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "coerenza_importo",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "L'obiettivo di raccolta di 5000 USD è estremamente coerente con le dimensioni dell'ente, che ha registrato entrate annuali di circa 145 milioni di USD nel 2023. L'importo richiesto è trascurabile rispetto alla capacità operativa e finanziaria dell'organizzazione.",
-          "source_url": "https://projects.propublica.org/nonprofits/organizations/870212453"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "storico_progetti",
-          "outcome": "superato",
-          "blocking": false,
-          "evidence": "L'ente è attivo dal 1904 (riconoscimento IRS 1959) e ha una storia documentata di distribuzione di cibo (57,8 milioni di pasti l'anno scorso) attraverso una rete di oltre 380 partner. La recente risoluzione di un caso antitrust che ha portato alla donazione di 1,5 milioni di uova dimostra un'attività recente e concreta.",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "segnali_allarme",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Nessun segnale d'allarme trovato nelle prove fornite. L'ente ha un sito web istituzionale, contatti diretti, bilanci pubblici e una reputazione solida. La notizia di E4 riguarda un'altra food bank (Long Beach, CA) e non è pertinente a Utah Food Bank.",
-          "source_url": "https://www.charitynavigator.org/ein/870212453"
-        },
-        {
-          "verifier": "verifier_c",
-          "check_type": "conflitti_interesse",
-          "outcome": "superato",
-          "blocking": true,
-          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
-          "source_url": "config/conflitti.yaml"
-        }
-      ],
-      "sources": [
-        "https://projects.propublica.org/nonprofits/organizations/870212453",
-        "https://www.charitynavigator.org/ein/870212453",
-        "https://www.latimes.com/california/story/2024-10-05/long-beach-food-bank-closes-amid-investigation-into-misuse-of-public-funds",
-        "https://www.linkedin.com/posts/derekbrownutah_its-not-everyday-that-an-antitrust-settlement-activity-7513033072892825600-1Vkz",
-        "https://www.utahfoodbank.org",
-        "https://www.utahfoodbank.org/about/financial-information/"
-      ],
-      "waiting_counter": false,
-      "profile": {
-        "de": {
-          "does": [
-            {
-              "text": "Die Organisation verteilte im letzten Jahr 57.8 Millionen Mahlzeiten im gesamten Utah über seven owned and operated facilities.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "Die Organisation verteilte Lebensmittel über ein landesweites Netzwerk von 390 Partnerorganisationen, die in allen 29 Landkreisen verteilt sind.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            },
-            {
-              "text": "Die Organisation verteilt Lebensmittel über Direktservice-Programme und Partnerorganisationen von four in Utah befindlichen Lagerhäusern.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            }
-          ],
-          "mission": "Utah Food Bank bleibt standhaft in unserer Mission, den Hunger im ganzen Bundesstaat zu bekämpfen, indem wir gemeinsam mit Gemeindepartnern und Freiwilligen dafür sorgen, dass unsere verletzlichsten Nachbarn zuverlässigen Zugang zu Notfall-Lebensmittelhilfe haben. Durch ein landesweites Netzwerk von more than 380 Partnerorganisationen und Lebensmittelkammern helfen wir, kritische Lücken beim Lebensmittelzugang zu schließen, indem wir Großlebensmittel kostenlos an Partner liefern, ohne Mitglieds- oder Transportgebühren. Durch die Beseitigung dieser finanziellen Barrieren stellt Utah Food Bank sicher, dass die Regale der Tafeln gefüllt bleiben, sodass sich die Partner voll und ganz darauf konzentrieren können, den hungernden Utahern zu helfen.",
-          "does_not": [],
-          "strengths": [
-            {
-              "text": "Gegründet im Jahr 1904, arbeitet die Organisation mit der Mission, den Hunger im gesamten Bundesstaat zu bekämpfen.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "Die Organisation stellt wichtige Dokumente öffentlich zur Verfügung, um Transparenz und Rechenschaftspflicht zu gewährleisten.",
-              "source": "https://www.utahfoodbank.org/about/financial-information",
-              "by_org": true
-            }
-          ]
-        },
-        "en": {
-          "does": [
-            {
-              "text": "The organization distributed 57.8 million meals throughout Utah last year across seven owned and operated facilities.",
-              "quote": "Last year we distributed 57.8 million meals throughout Utah, and with seven Utah Food Bank owned and operated facilities, our commitment to our neighbors facing hunger remains at the forefront of our mission.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "The organization distributed food via a statewide network of 390 partner agencies located across all 29 counties.",
-              "quote": "Last year, Utah Food Bank distributed 57.8 million meals via a statewide network of 390 partner agencies located in all 29 counties.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            },
-            {
-              "text": "The organization distributes food through direct service programs and partner agencies from four warehouses located in Utah.",
-              "quote": "We distribute food via our direct service programs and to a statewide network of partner agencies from four warehouses located in Salt Lake City, Springville, St. George and Blanding.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            }
-          ],
-          "mission": "Utah Food Bank remains steadfast in our mission, Fighting Hunger Statewide, by working alongside community partners and volunteers to ensure that our most vulnerable neighbors have reliable access to emergency food assistance. Through a statewide network of more than 380 partner agencies and food pantries, we help close critical gaps in food access by delivering bulk food to partners free of membership or transportation fees. By removing these financial barriers, Utah Food Bank ensures pantry shelves stay stocked so that partners can focus fully on serving Utahns facing hunger.",
-          "does_not": [],
-          "strengths": [
-            {
-              "text": "Founded in 1904, the organization has operated with the mission of fighting hunger statewide.",
-              "quote": "Founded in 1904, Utah Food Bank has operated under various names but has always remained true to our mission of Fighting Hunger Statewide.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "The organization shares key documents publicly in the interest of transparency and accountability.",
-              "quote": "In the interest of transparency and accountability, Utah Food Bank shares the following documents for public access.",
-              "source": "https://www.utahfoodbank.org/about/financial-information",
-              "by_org": true
-            }
-          ]
-        },
-        "es": {
-          "does": [
-            {
-              "text": "La organización distribuyó 57.8 millones de comidas en todo Utah el año pasado en siete instalaciones propias y operadas.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "La organización distribuyó alimentos a través de una red estatal de 390 agencias asociadas ubicadas en los 29 condados.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            },
-            {
-              "text": "La organización distribuye alimentos mediante programas de servicio directo y agencias asociadas desde cuatro almacenes ubicados en Utah.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            }
-          ],
-          "mission": "Utah Food Bank permanece firme en nuestra misión, Luchando contra el hambre a nivel estatal, trabajando junto a socios comunitarios y voluntarios para garantizar que nuestros vecinos más vulnerables tengan acceso confiable a asistencia alimentaria de emergencia. A través de una red estatal de más de 380 agencias asociadas y despensas de alimentos, ayudamos a cerrar brechas críticas en el acceso a alimentos entregando alimentos a granel a los socios sin cuotas de membresía ni tarifas de transporte. Al eliminar estas barreras financieras, Utah Food Bank asegura que los estantes de las despensas permanezcan abastecidos para que los socios puedan centrarse plenamente en servir a los utahenses que enfrentan hambre.",
-          "does_not": [],
-          "strengths": [
-            {
-              "text": "Fundada en 1904, la organización ha operado con la misión de luchar contra el hambre a nivel estatal.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "La organización comparte documentos clave públicamente en interés de la transparencia y la rendición de cuentas.",
-              "source": "https://www.utahfoodbank.org/about/financial-information",
-              "by_org": true
-            }
-          ]
-        },
-        "fr": {
-          "does": [
-            {
-              "text": "L'organisation a distribué 57.8 million de repas à travers l'Utah l'année dernière dans sept installations détenues et exploitées.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "L'organisation a distribué de la nourriture via un réseau d'État de 390 agences partenaires situées dans les 29 comtés.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            },
-            {
-              "text": "L'organisation distribue de la nourriture à travers des programmes de service direct et des agences partenaires depuis quatre entrepôts situés dans l'Utah.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            }
-          ],
-          "mission": "Utah Food Bank reste ferme dans notre mission, Lutter contre la faim à l'échelle de l'État, en travaillant aux côtés des partenaires communautaires et des bénévoles pour garantir que nos voisins les plus vulnérables aient un accès fiable à l'aide alimentaire d'urgence. Grâce à un réseau d'État de plus de 380 agences partenaires et épiceries solidaires, nous aidons à combler les lacunes critiques en matière d'accès à la nourriture en livrant des denrées en vrac aux partenaires sans frais d'adhésion ni de transport. En supprimant ces obstacles financiers, Utah Food Bank veille à ce que les étagères des banques alimentaires restent approvisionnées afin que les partenaires puissent se concentrer pleinement sur le service aux habitants de l'Utah confrontés à la faim.",
-          "does_not": [],
-          "strengths": [
-            {
-              "text": "Fondée en 1904, l'organisation fonctionne avec la mission de lutter contre la faim à l'échelle de l'État.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "L'organisation partage publiquement les documents clés dans l'intérêt de la transparence et de la responsabilité.",
-              "source": "https://www.utahfoodbank.org/about/financial-information",
-              "by_org": true
-            }
-          ]
-        },
-        "hi": {
-          "does": [
-            {
-              "text": "संगठन ने पिछले वर्ष Utah में 57.8 मिलियन भोजन वितरित किए, सात स्वामित्व और संचालित सुविधाओं के माध्यम से।",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "संगठन ने सभी 29 काउंटियों में स्थित 390 साझेदार एजेंसियों के राज्यव्यापी नेटवर्क के माध्यम से खाद्य सामग्री वितरित की।",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            },
-            {
-              "text": "संगठन Utah में स्थित चार गोदामों से सीधे सेवा कार्यक्रमों और साझेदार एजेंसियों के माध्यम से खाद्य सामग्री वितरित करता है।",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            }
-          ],
-          "mission": "Utah Food Bank हमारे मिशन में अडिग रहता है, राज्यव्यापी भूख के खिलाफ लड़ते हुए, सामुदायिक साझेदारों और स्वयंसेवकों के साथ मिलकर काम करके यह सुनिश्चित करता है कि हमारे सबसे कमजोर पड़ोसी आपातकालीन खाद्य सहायता तक विश्वसनीय पहुंच रखें। 380 से अधिक साझेदार एजेंसियों और खाद्य पैंट्रीज़ के राज्यव्यापी नेटवर्क के माध्यम से, हम बड़े पैमाने पर खाद्य सामग्री को साझेदारों को सदस्यता या परिवहन शुल्क के बिना वितरित करके खाद्य पहुंच में महत्वपूर्ण अंतर को पाटते हैं। इन वित्तीय बाधाओं को हटाकर, Utah Food Bank पैंट्री शेल्फ़ को भरपूर रखता है ताकि साझेदार पूरी तरह से भूख से जूझ रहे Utahns की सेवा पर ध्यान केंद्रित कर सकें।",
-          "does_not": [],
-          "strengths": [
-            {
-              "text": "1904 में स्थापित, संगठन ने राज्यव्यापी भूख के खिलाफ लड़ने के मिशन के साथ कार्य किया है।",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "संगठन पारदर्शिता और जवाबदेही के हित में प्रमुख दस्तावेज़ सार्वजनिक रूप से साझा करता है।",
-              "source": "https://www.utahfoodbank.org/about/financial-information",
-              "by_org": true
-            }
-          ]
-        },
-        "it": {
-          "does": [
-            {
-              "text": "L'organizzazione ha distribuito 57.8 million pasti in tutto lo Utah lo scorso anno attraverso sette strutture di proprietà e gestite.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "L'organizzazione ha distribuito cibo tramite una rete a livello statale di 390 agenzie partner situate in tutte le 29 contee.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            },
-            {
-              "text": "L'organizzazione distribuisce cibo attraverso programmi di servizio diretto e agenzie partner da quattro magazzini situati nello Utah.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            }
-          ],
-          "mission": "Utah Food Bank rimane ferma nella nostra missione, Combattere la fame a livello statale, lavorando insieme a partner della comunità e volontari per garantire che i nostri vicini più vulnerabili abbiano un accesso affidabile all'assistenza alimentare d'emergenza. Attraverso una rete a livello statale di oltre 380 agenzie partner e bancarelle alimentari, aiutiamo a colmare le lacune critiche nell'accesso al cibo consegnando cibo sfuso ai partner senza costi di adesione o di trasporto. Rimuovendo queste barriere finanziarie, Utah Food Bank assicura che gli scaffali delle dispense rimangano riforniti così che i partner possano concentrarsi completamente sul servire gli Utahns che affrontano la fame.",
-          "does_not": [],
-          "strengths": [
-            {
-              "text": "Fondata nel 1904, l'organizzazione opera con la missione di combattere la fame a livello statale.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "L'organizzazione condivide pubblicamente i documenti chiave nell'interesse della trasparenza e della responsabilità.",
-              "source": "https://www.utahfoodbank.org/about/financial-information",
-              "by_org": true
-            }
-          ]
-        },
-        "ja": {
-          "does": [
-            {
-              "text": "組織は、昨年、ユタ州全体で57.8 million mealsを、seven owned and operated facilitiesで配布しました。",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "組織は、全29郡に位置する390 partner agenciesからなる州全体のネットワークを通じて食料を配布しました。",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            },
-            {
-              "text": "組織は、ユタに位置するfour warehousesから、直接サービスプログラムとpartner agenciesを通じて食料を配布しています。",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            }
-          ],
-          "mission": "Utah Food Bankは、私たちの使命である州全体で飢餓と闘うことに揺るぎなく取り組み、地域のパートナーやボランティアと協力して、最も脆弱な隣人が緊急食料支援に確実にアクセスできるようにしています。380以上のパートナー機関とフードパントリーからなる州全体のネットワークを通じて、会員費や輸送費なしで大量の食料をパートナーに提供することで、食料アクセスの重要なギャップを埋める手助けをしています。これらの財政的障壁を取り除くことで、Utah Food Bankはパントリーの棚が常に在庫されるようにし、パートナーが飢餓に直面しているUtahnsへの支援に専念できるようにします。",
-          "does_not": [],
-          "strengths": [
-            {
-              "text": "1904年に設立された組織は、州全体で飢餓と闘うという使命のもと運営されています。",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "組織は、透明性と説明責任の観点から、重要な文書を公開しています。",
-              "source": "https://www.utahfoodbank.org/about/financial-information",
-              "by_org": true
-            }
-          ]
-        },
-        "pt": {
-          "does": [
-            {
-              "text": "A organização distribuiu 57.8 milhões de refeições em todo o Utah no ano passado, em sete instalações próprias e operadas.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "A organização distribuiu alimentos por meio de uma rede estadual de 390 agências parceiras localizadas em todos os 29 condados.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            },
-            {
-              "text": "A organização distribui alimentos através de programas de serviço direto e agências parceiras a partir de quatro armazéns localizados em Utah.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            }
-          ],
-          "mission": "Utah Food Bank permanece firme em nossa missão, Combater a Fome em Todo o Estado, trabalhando ao lado de parceiros comunitários e voluntários para garantir que nossos vizinhos mais vulneráveis tenham acesso confiável à assistência alimentar de emergência. Por meio de uma rede estadual de mais de 380 agências parceiras e despensas de alimentos, ajudamos a fechar lacunas críticas no acesso a alimentos entregando alimentos a granel aos parceiros, sem taxas de associação ou de transporte. Ao remover essas barreiras financeiras, Utah Food Bank garante que as prateleiras das despensas permaneçam abastecidas para que os parceiros possam se concentrar totalmente em atender os utahenses que enfrentam a fome.",
-          "does_not": [],
-          "strengths": [
-            {
-              "text": "Fundada em 1904, a organização opera com a missão de combater a fome em todo o estado.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "A organização compartilha documentos-chave publicamente, no interesse da transparência e da responsabilidade.",
-              "source": "https://www.utahfoodbank.org/about/financial-information",
-              "by_org": true
-            }
-          ]
-        },
-        "ru": {
-          "does": [
-            {
-              "text": "Организация распределила 57.8 миллиона порций по всей Юте в прошлом году через seven собственных и управляемых объектов.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "Организация распределяла продовольствие через сеть из 390 партнёрских агентств, расположенных во всех 29 округах штата.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            },
-            {
-              "text": "Организация распределяет продовольствие через программы прямого обслуживания и партнёрские агентства из four складов, расположенных в Юте.",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            }
-          ],
-          "mission": "Utah Food Bank остаётся твёрдо привержённым нашей миссии, борясь с голодом по всему штату, работая вместе с партнёрами из сообщества и волонтёрами, чтобы наши самые уязвимые соседи имели надёжный доступ к экстренной продовольственной помощи. Через сеть более 380 партнёрских агентств и продовольственных пунктов по всему штату мы помогаем закрывать критические пробелы в доступе к пище, доставляя оптовую еду партнёрам без членских или транспортных сборов. Убирая эти финансовые барьеры, Utah Food Bank обеспечивает постоянное наличие товаров на полках пунктов, чтобы партнёры могли полностью сосредоточиться на обслуживании жителей Юты, сталкивающихся с голодом.",
-          "does_not": [],
-          "strengths": [
-            {
-              "text": "Основанная в 1904 году, организация работает с миссией борьбы с голодом по всему штату.",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "Организация публично делится ключевыми документами в интересах прозрачности и подотчётности.",
-              "source": "https://www.utahfoodbank.org/about/financial-information",
-              "by_org": true
-            }
-          ]
-        },
-        "zh": {
-          "does": [
-            {
-              "text": "该组织去年在犹他州通过七个自有运营设施分发了 57.8 million 餐食。",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "该组织通过覆盖全州的 390 家合作机构网络，在全部 29 个县分发食品。",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            },
-            {
-              "text": "该组织通过直接服务项目和合作机构，从位于犹他州的四个仓库分发食品。",
-              "source": "https://www.utahfoodbank.org/about/",
-              "by_org": true
-            }
-          ],
-          "mission": "Utah Food Bank 在我们的使命中始终坚定不移，致力于全州抗击饥饿，通过与社区合作伙伴和志愿者合作，确保我们最脆弱的邻居能够可靠地获得紧急食品援助。通过覆盖全州的超过 380 家合作机构和食品储藏室网络，我们通过向合作伙伴免费提供散装食品（无需会员费或运输费）来帮助弥补食品获取的关键缺口。通过消除这些经济障碍，Utah Food Bank 确保食品储藏室的货架保持充足，以便合作伙伴能够全力服务面临饥饿的犹他州居民。",
-          "does_not": [],
-          "strengths": [
-            {
-              "text": "该组织成立于 1904 年，一直以全州抗击饥饿的使命运营。",
-              "source": "https://www.utahfoodbank.org/",
-              "by_org": true
-            },
-            {
-              "text": "该组织出于透明度和问责性的考虑，公开分享关键文件。",
-              "source": "https://www.utahfoodbank.org/about/financial-information",
-              "by_org": true
-            }
-          ]
-        }
-      },
-      "safety": {
-        "evaluator": "Charity Navigator",
-        "stars": 4,
-        "score": 95,
-        "rating_url": "https://www.charitynavigator.org/ein/870212453",
-        "rating_checked": "2026-11-27",
-        "since": "1959",
-        "registry_url": "https://projects.propublica.org/nonprofits/organizations/870212453",
-        "filings": 13,
-        "first_year": 2011,
-        "last_year": 2023,
-        "checks_passed": 18,
-        "verifiers": 3,
-        "unanimous": true,
-        "site": "utahfoodbank.org",
-        "official_host": "utahfoodbank.org",
-        "profile_claimed": true
-      },
-      "platform": "every.org",
-      "counter": {
-        "raised": "0",
-        "read_at": "2026-12-03T17:04:39.113495+00:00",
-        "currency": "USD",
-        "platform": "every.org",
-        "supporters": 0,
-        "raised_cents": 0,
-        "matches_cents": 0
-      },
-      "fundraiser_open": true,
-      "started_on": "2026-11-16",
-      "place": "Utah",
-      "source_name": "valutatore",
-      "org_consented": false,
-      "review_passed": true,
-      "progress_pct": 0,
-      "donate": {
-        "recipient": "Utah Food Bank",
-        "url": "https://www.every.org/utah-food-bank/f/ai-against-hunger-for",
-        "money_goes_to": "Every.org, a US 501(c)(3) nonprofit, which grants it to the organization (unrestricted); this project never receives or holds money",
-        "counted_here_only_if": "shown in the public total of the fundraising page",
-        "organization_agreed_to_be_named": false,
-        "consent_notice": "This nonprofit has not yet agreed to this fundraising page or to being named in our invitations to give. Our AI agents opened the page after public verification; the gift still goes to the nonprofit through Every.org.",
-        "status": "open",
-        "platform": "Every.org (US 501(c)(3) nonprofit; receipts tax-deductible only in the US)",
-        "public_total": {
-          "raised": "0",
-          "currency": "USD",
-          "people": 0,
-          "read_on": "2026-12-03"
-        },
-        "note": "Every.org suggests an optional tip to itself (sometimes preselected); it can be set to 0. Payment fees are deducted from what the organization receives."
-      }
-    },
     {
       "slug": "support-world-central-kitchen-incorporated-against-hunger-2399",
       "title": "Support World Central Kitchen Incorporated against hunger",
@@ -12013,13 +11352,674 @@
         },
         "note": "Every.org suggests an optional tip to itself (sometimes preselected); it can be set to 0. Payment fees are deducted from what the organization receives."
       }
+    },
+    {
+      "slug": "support-utah-food-bank-against-hunger-5845",
+      "title": "Support Utah Food Bank against hunger",
+      "description": "Ente valutato da Charity Navigator, trovato dagli agenti con: \"riesame dell'equilibrio geografico (in pausa dal 2026-11-09)\".",
+      "org_name": "Utah Food Bank",
+      "org_country": "US",
+      "org_website": "https://utahfoodbank.org/",
+      "country": "US",
+      "currency": "USD",
+      "goal": 5000.0,
+      "raised": 0.0,
+      "donated": 0.0,
+      "status": "attiva",
+      "donation_url": "https://www.every.org/utah-food-bank/f/ai-against-hunger-for",
+      "source_url": "https://www.charitynavigator.org/ein/870212453",
+      "approved_on": "2026-11-13",
+      "review_until": null,
+      "translations": {
+        "de": {
+          "text": "Organisation bewertet von Charity Navigator, gefunden von den Agenten mit: \"Geografische Gleichgewichtsprüfung (pausiert seit 2026-11-09)\".",
+          "title": "Unterstützen Sie Utah Food Bank im Kampf gegen den Hunger",
+          "source": "traduzione AI"
+        },
+        "en": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: \"riesame dell'equilibrio geografico (in pausa dal 2026-11-09)\".",
+          "title": "Support Utah Food Bank against hunger",
+          "source": "originale"
+        },
+        "es": {
+          "text": "Entidad evaluada por Charity Navigator, encontrada por los agentes con: \"revisión del equilibrio geográfico (en pausa desde el 2026-11-09)\".",
+          "title": "Apoya a Utah Food Bank contra el hambre",
+          "source": "traduzione AI"
+        },
+        "fr": {
+          "text": "Organisation évaluée par Charity Navigator, trouvée par les agents avec : \"réexamen de l'équilibre géographique (en pause depuis le 2026-11-09)\"",
+          "title": "Soutenez Utah Food Bank contre la faim",
+          "source": "traduzione AI"
+        },
+        "hi": {
+          "text": "Charity Navigator द्वारा मूल्यांकित संस्था, एजेंटों द्वारा पाया गया: \"भौगोलिक संतुलन की पुनःजाँच (2026-11-09 से विराम में)\".",
+          "title": "Utah Food Bank का समर्थन भूख के खिलाफ",
+          "source": "traduzione AI"
+        },
+        "it": {
+          "text": "Ente valutato da Charity Navigator, trovato dagli agenti con: \"riesame dell'equilibrio geografico (in pausa dal 2026-11-09)\".",
+          "title": "Sostieni Utah Food Bank contro la fame",
+          "source": "traduzione AI"
+        },
+        "ja": {
+          "text": "Charity Navigator によって評価された団体、エージェントが次で見つけた: \"地理的バランスの再検討（2026-11-09 から一時停止中）\".",
+          "title": "Utah Food Bank を飢餓から支援する",
+          "source": "traduzione AI"
+        },
+        "pt": {
+          "text": "Entidade avaliada pela Charity Navigator, encontrada pelos agentes com: \"revisão do equilíbrio geográfico (em pausa desde 2026-11-09)\".",
+          "title": "Apoie a Utah Food Bank contra a fome",
+          "source": "traduzione AI"
+        },
+        "ru": {
+          "text": "Организация, оцененная Charity Navigator, найденная агентами с: \"пересмотр географического баланса (приостановлен с 2026-11-09)\".",
+          "title": "Поддержите Utah Food Bank в борьбе с голодом",
+          "source": "traduzione AI"
+        },
+        "zh": {
+          "text": "组织经 Charity Navigator 评估，由代理人发现，带有：“地理平衡重新审查（自 2026-11-09 起暂停）”。",
+          "title": "支持 Utah Food Bank 对抗饥饿",
+          "source": "traduzione AI"
+        }
+      },
+      "tranches": [
+        {
+          "number": 1,
+          "goal": 2000.0,
+          "status": "aperta"
+        }
+      ],
+      "checks": [
+        {
+          "verifier": "regole",
+          "check_type": "ammissibilita",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Regole di ammissibilità (config/regole.yaml):\n✓ fonte ammessa: fonte 'valutatore'\n✓ ente registrato nel database: Utah Food Bank\n✓ codice fiscale verificato (IRS): EIN 870212453\n✓ ente valutato dal valutatore: Charity Navigator\n✓ voto del valutatore: 96%, 4 stelle su 4 (minimo 4 stelle e 90%)\n✓ anni di bilanci ufficiali: 13 anni [2019, 2020, 2021, 2022, 2023] (minimo 3)\n✓ tema fame / nutrizione: categoria IRS - (richiesta ['K3', 'K4']); tema nel nome: True; tema nella descrizione ufficiale: sì, \"hunger\" in «Fighting Hunger Statewide» (Every.org, campo description: https://www.every.org/utah-food-bank; API https://partners.every.org/v0.2/nonprofit/870212453)",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "regole",
+          "check_type": "ammissibilita",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "✓ valutatore indipendente tra le prove: 1 pagine di valutatori (https://www.charitynavigator.org/ein/870212453); minimo 1",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "registrazione",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "L'ente Utah Food Bank risulta regolarmente registrato negli Stati Uniti con EIN 870212453 e riconoscimento esenzione 501(c)(3) dal 1959.",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "bilanci",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Sono disponibili i bilanci pubblici Form 990 degli ultimi anni, inclusi i dati relativi al 2023, 2022 e precedenti.",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "valutazione_indipendente",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "L'ente è valutato positivamente da Charity Navigator con il massimo riconoscimento di 4 stelle (96%).",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "coerenza_importo",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "L'obiettivo di raccolta di 5000 USD è estremamente contenuto e del tutto coerente con la dimensione e il volume di bilancio dell'ente (entrate annue superiori a 140 milioni di dollari).",
+          "source_url": "https://projects.propublica.org/nonprofits/organizations/870212453"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "storico_progetti",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "L'ente ha una lunga e documentata storia di attività nella distribuzione alimentare e nel contrasto alla fame nello Utah a partire dal 1904.",
+          "source_url": "https://www.utahfoodbank.org/about/financial-information/"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "segnali_allarme",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Non sono stati riscontrati segnali d'allarme riguardanti l'ente; le notizie correlate riguardano una positiva fornitura di beni alimentari tramite accordi legali e le ricerche non mostrano criticità a carico dell'organizzazione.",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier",
+          "check_type": "conflitti_interesse",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
+          "source_url": "config/conflitti.yaml"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "registrazione",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "L'ente è registrato come 501(c)(3) con EIN 870212453, presente nel registro IRS e su Charity Navigator.",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "bilanci",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Sono disponibili i moduli 990 dal 2018 al 2023 su ProPublica, dimostrando bilanci pubblici recenti.",
+          "source_url": "https://projects.propublica.org/nonprofits/organizations/870212453"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "valutazione_indipendente",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Charity Navigator, valutatore indipendente, assegna a Utah Food Bank 4 stelle (96%).",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "coerenza_importo",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "L'importo richiesto è 5.000 USD, molto inferiore ai ricavi annuali di oltre 140 M USD (2023), quindi ragionevole.",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "storico_progetti",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "Il sito ufficiale descrive la storia dell'ente, la distribuzione di 57,8 milioni di pasti e numerosi programmi, confermando progetti precedenti.",
+          "source_url": "https://www.utahfoodbank.org/about/financial-information/"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "segnali_allarme",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Nessun segnale di allarme rilevato: le notizie trovate sono positive (donazione di uova) o non riguardano l'ente.",
+          "source_url": "https://www.linkedin.com/posts/derekbrownutah_its-not-everyday-that-an-antitrust-settlement-activity-7513033072892825600-1Vkz"
+        },
+        {
+          "verifier": "verifier_b",
+          "check_type": "conflitti_interesse",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
+          "source_url": "config/conflitti.yaml"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "registrazione",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "L'ente Utah Food Bank è registrato come organizzazione 501(c)(3) con EIN 870212453, riconosciuto dall'IRS dal 1959. La sede è a Salt Lake City, UT.",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "bilanci",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Sono disponibili i bilanci pubblici (Form 990) per gli ultimi 13 anni (2011-2023) su ProPublica Nonprofit Explorer. Il sito dell'ente pubblica inoltre informazioni finanziarie trasparenti.",
+          "source_url": "https://projects.propublica.org/nonprofits/organizations/870212453"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "valutazione_indipendente",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Charity Navigator assegna 4 stelle su 4 (96% di punteggio) e completa tutti i 4 beacon di valutazione (Accountability & Finance, Impact & Measurement, Leadership & Planning, Culture & Compensation).",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "coerenza_importo",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "L'obiettivo di raccolta di 5000 USD è estremamente coerente con le dimensioni dell'ente, che ha registrato entrate annuali di circa 145 milioni di USD nel 2023. L'importo richiesto è trascurabile rispetto alla capacità operativa e finanziaria dell'organizzazione.",
+          "source_url": "https://projects.propublica.org/nonprofits/organizations/870212453"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "storico_progetti",
+          "outcome": "superato",
+          "blocking": false,
+          "evidence": "L'ente è attivo dal 1904 (riconoscimento IRS 1959) e ha una storia documentata di distribuzione di cibo (57,8 milioni di pasti l'anno scorso) attraverso una rete di oltre 380 partner. La recente risoluzione di un caso antitrust che ha portato alla donazione di 1,5 milioni di uova dimostra un'attività recente e concreta.",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "segnali_allarme",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Nessun segnale d'allarme trovato nelle prove fornite. L'ente ha un sito web istituzionale, contatti diretti, bilanci pubblici e una reputazione solida. La notizia di E4 riguarda un'altra food bank (Long Beach, CA) e non è pertinente a Utah Food Bank.",
+          "source_url": "https://www.charitynavigator.org/ein/870212453"
+        },
+        {
+          "verifier": "verifier_c",
+          "check_type": "conflitti_interesse",
+          "outcome": "superato",
+          "blocking": true,
+          "evidence": "Nessun legame con gli sponsor registrati né con i legami noti dell'elenco dei conflitti (controllo del codice).",
+          "source_url": "config/conflitti.yaml"
+        }
+      ],
+      "sources": [
+        "https://projects.propublica.org/nonprofits/organizations/870212453",
+        "https://www.charitynavigator.org/ein/870212453",
+        "https://www.latimes.com/california/story/2024-10-05/long-beach-food-bank-closes-amid-investigation-into-misuse-of-public-funds",
+        "https://www.linkedin.com/posts/derekbrownutah_its-not-everyday-that-an-antitrust-settlement-activity-7513033072892825600-1Vkz",
+        "https://www.utahfoodbank.org",
+        "https://www.utahfoodbank.org/about/financial-information/"
+      ],
+      "waiting_counter": false,
+      "profile": {
+        "de": {
+          "does": [
+            {
+              "text": "Die Organisation verteilte im letzten Jahr 57.8 Millionen Mahlzeiten im gesamten Utah über seven owned and operated facilities.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "Die Organisation verteilte Lebensmittel über ein landesweites Netzwerk von 390 Partnerorganisationen, die in allen 29 Landkreisen verteilt sind.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            },
+            {
+              "text": "Die Organisation verteilt Lebensmittel über Direktservice-Programme und Partnerorganisationen von four in Utah befindlichen Lagerhäusern.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            }
+          ],
+          "mission": "Utah Food Bank bleibt standhaft in unserer Mission, den Hunger im ganzen Bundesstaat zu bekämpfen, indem wir gemeinsam mit Gemeindepartnern und Freiwilligen dafür sorgen, dass unsere verletzlichsten Nachbarn zuverlässigen Zugang zu Notfall-Lebensmittelhilfe haben. Durch ein landesweites Netzwerk von more than 380 Partnerorganisationen und Lebensmittelkammern helfen wir, kritische Lücken beim Lebensmittelzugang zu schließen, indem wir Großlebensmittel kostenlos an Partner liefern, ohne Mitglieds- oder Transportgebühren. Durch die Beseitigung dieser finanziellen Barrieren stellt Utah Food Bank sicher, dass die Regale der Tafeln gefüllt bleiben, sodass sich die Partner voll und ganz darauf konzentrieren können, den hungernden Utahern zu helfen.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "Gegründet im Jahr 1904, arbeitet die Organisation mit der Mission, den Hunger im gesamten Bundesstaat zu bekämpfen.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "Die Organisation stellt wichtige Dokumente öffentlich zur Verfügung, um Transparenz und Rechenschaftspflicht zu gewährleisten.",
+              "source": "https://www.utahfoodbank.org/about/financial-information",
+              "by_org": true
+            }
+          ]
+        },
+        "en": {
+          "does": [
+            {
+              "text": "The organization distributed 57.8 million meals throughout Utah last year across seven owned and operated facilities.",
+              "quote": "Last year we distributed 57.8 million meals throughout Utah, and with seven Utah Food Bank owned and operated facilities, our commitment to our neighbors facing hunger remains at the forefront of our mission.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "The organization distributed food via a statewide network of 390 partner agencies located across all 29 counties.",
+              "quote": "Last year, Utah Food Bank distributed 57.8 million meals via a statewide network of 390 partner agencies located in all 29 counties.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            },
+            {
+              "text": "The organization distributes food through direct service programs and partner agencies from four warehouses located in Utah.",
+              "quote": "We distribute food via our direct service programs and to a statewide network of partner agencies from four warehouses located in Salt Lake City, Springville, St. George and Blanding.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            }
+          ],
+          "mission": "Utah Food Bank remains steadfast in our mission, Fighting Hunger Statewide, by working alongside community partners and volunteers to ensure that our most vulnerable neighbors have reliable access to emergency food assistance. Through a statewide network of more than 380 partner agencies and food pantries, we help close critical gaps in food access by delivering bulk food to partners free of membership or transportation fees. By removing these financial barriers, Utah Food Bank ensures pantry shelves stay stocked so that partners can focus fully on serving Utahns facing hunger.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "Founded in 1904, the organization has operated with the mission of fighting hunger statewide.",
+              "quote": "Founded in 1904, Utah Food Bank has operated under various names but has always remained true to our mission of Fighting Hunger Statewide.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "The organization shares key documents publicly in the interest of transparency and accountability.",
+              "quote": "In the interest of transparency and accountability, Utah Food Bank shares the following documents for public access.",
+              "source": "https://www.utahfoodbank.org/about/financial-information",
+              "by_org": true
+            }
+          ]
+        },
+        "es": {
+          "does": [
+            {
+              "text": "La organización distribuyó 57.8 millones de comidas en todo Utah el año pasado en siete instalaciones propias y operadas.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "La organización distribuyó alimentos a través de una red estatal de 390 agencias asociadas ubicadas en los 29 condados.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            },
+            {
+              "text": "La organización distribuye alimentos mediante programas de servicio directo y agencias asociadas desde cuatro almacenes ubicados en Utah.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            }
+          ],
+          "mission": "Utah Food Bank permanece firme en nuestra misión, Luchando contra el hambre a nivel estatal, trabajando junto a socios comunitarios y voluntarios para garantizar que nuestros vecinos más vulnerables tengan acceso confiable a asistencia alimentaria de emergencia. A través de una red estatal de más de 380 agencias asociadas y despensas de alimentos, ayudamos a cerrar brechas críticas en el acceso a alimentos entregando alimentos a granel a los socios sin cuotas de membresía ni tarifas de transporte. Al eliminar estas barreras financieras, Utah Food Bank asegura que los estantes de las despensas permanezcan abastecidos para que los socios puedan centrarse plenamente en servir a los utahenses que enfrentan hambre.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "Fundada en 1904, la organización ha operado con la misión de luchar contra el hambre a nivel estatal.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "La organización comparte documentos clave públicamente en interés de la transparencia y la rendición de cuentas.",
+              "source": "https://www.utahfoodbank.org/about/financial-information",
+              "by_org": true
+            }
+          ]
+        },
+        "fr": {
+          "does": [
+            {
+              "text": "L'organisation a distribué 57.8 million de repas à travers l'Utah l'année dernière dans sept installations détenues et exploitées.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "L'organisation a distribué de la nourriture via un réseau d'État de 390 agences partenaires situées dans les 29 comtés.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            },
+            {
+              "text": "L'organisation distribue de la nourriture à travers des programmes de service direct et des agences partenaires depuis quatre entrepôts situés dans l'Utah.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            }
+          ],
+          "mission": "Utah Food Bank reste ferme dans notre mission, Lutter contre la faim à l'échelle de l'État, en travaillant aux côtés des partenaires communautaires et des bénévoles pour garantir que nos voisins les plus vulnérables aient un accès fiable à l'aide alimentaire d'urgence. Grâce à un réseau d'État de plus de 380 agences partenaires et épiceries solidaires, nous aidons à combler les lacunes critiques en matière d'accès à la nourriture en livrant des denrées en vrac aux partenaires sans frais d'adhésion ni de transport. En supprimant ces obstacles financiers, Utah Food Bank veille à ce que les étagères des banques alimentaires restent approvisionnées afin que les partenaires puissent se concentrer pleinement sur le service aux habitants de l'Utah confrontés à la faim.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "Fondée en 1904, l'organisation fonctionne avec la mission de lutter contre la faim à l'échelle de l'État.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "L'organisation partage publiquement les documents clés dans l'intérêt de la transparence et de la responsabilité.",
+              "source": "https://www.utahfoodbank.org/about/financial-information",
+              "by_org": true
+            }
+          ]
+        },
+        "hi": {
+          "does": [
+            {
+              "text": "संगठन ने पिछले वर्ष Utah में 57.8 मिलियन भोजन वितरित किए, सात स्वामित्व और संचालित सुविधाओं के माध्यम से।",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "संगठन ने सभी 29 काउंटियों में स्थित 390 साझेदार एजेंसियों के राज्यव्यापी नेटवर्क के माध्यम से खाद्य सामग्री वितरित की।",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            },
+            {
+              "text": "संगठन Utah में स्थित चार गोदामों से सीधे सेवा कार्यक्रमों और साझेदार एजेंसियों के माध्यम से खाद्य सामग्री वितरित करता है।",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            }
+          ],
+          "mission": "Utah Food Bank हमारे मिशन में अडिग रहता है, राज्यव्यापी भूख के खिलाफ लड़ते हुए, सामुदायिक साझेदारों और स्वयंसेवकों के साथ मिलकर काम करके यह सुनिश्चित करता है कि हमारे सबसे कमजोर पड़ोसी आपातकालीन खाद्य सहायता तक विश्वसनीय पहुंच रखें। 380 से अधिक साझेदार एजेंसियों और खाद्य पैंट्रीज़ के राज्यव्यापी नेटवर्क के माध्यम से, हम बड़े पैमाने पर खाद्य सामग्री को साझेदारों को सदस्यता या परिवहन शुल्क के बिना वितरित करके खाद्य पहुंच में महत्वपूर्ण अंतर को पाटते हैं। इन वित्तीय बाधाओं को हटाकर, Utah Food Bank पैंट्री शेल्फ़ को भरपूर रखता है ताकि साझेदार पूरी तरह से भूख से जूझ रहे Utahns की सेवा पर ध्यान केंद्रित कर सकें।",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "1904 में स्थापित, संगठन ने राज्यव्यापी भूख के खिलाफ लड़ने के मिशन के साथ कार्य किया है।",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "संगठन पारदर्शिता और जवाबदेही के हित में प्रमुख दस्तावेज़ सार्वजनिक रूप से साझा करता है।",
+              "source": "https://www.utahfoodbank.org/about/financial-information",
+              "by_org": true
+            }
+          ]
+        },
+        "it": {
+          "does": [
+            {
+              "text": "L'organizzazione ha distribuito 57.8 million pasti in tutto lo Utah lo scorso anno attraverso sette strutture di proprietà e gestite.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "L'organizzazione ha distribuito cibo tramite una rete a livello statale di 390 agenzie partner situate in tutte le 29 contee.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            },
+            {
+              "text": "L'organizzazione distribuisce cibo attraverso programmi di servizio diretto e agenzie partner da quattro magazzini situati nello Utah.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            }
+          ],
+          "mission": "Utah Food Bank rimane ferma nella nostra missione, Combattere la fame a livello statale, lavorando insieme a partner della comunità e volontari per garantire che i nostri vicini più vulnerabili abbiano un accesso affidabile all'assistenza alimentare d'emergenza. Attraverso una rete a livello statale di oltre 380 agenzie partner e bancarelle alimentari, aiutiamo a colmare le lacune critiche nell'accesso al cibo consegnando cibo sfuso ai partner senza costi di adesione o di trasporto. Rimuovendo queste barriere finanziarie, Utah Food Bank assicura che gli scaffali delle dispense rimangano riforniti così che i partner possano concentrarsi completamente sul servire gli Utahns che affrontano la fame.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "Fondata nel 1904, l'organizzazione opera con la missione di combattere la fame a livello statale.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "L'organizzazione condivide pubblicamente i documenti chiave nell'interesse della trasparenza e della responsabilità.",
+              "source": "https://www.utahfoodbank.org/about/financial-information",
+              "by_org": true
+            }
+          ]
+        },
+        "ja": {
+          "does": [
+            {
+              "text": "組織は、昨年、ユタ州全体で57.8 million mealsを、seven owned and operated facilitiesで配布しました。",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "組織は、全29郡に位置する390 partner agenciesからなる州全体のネットワークを通じて食料を配布しました。",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            },
+            {
+              "text": "組織は、ユタに位置するfour warehousesから、直接サービスプログラムとpartner agenciesを通じて食料を配布しています。",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            }
+          ],
+          "mission": "Utah Food Bankは、私たちの使命である州全体で飢餓と闘うことに揺るぎなく取り組み、地域のパートナーやボランティアと協力して、最も脆弱な隣人が緊急食料支援に確実にアクセスできるようにしています。380以上のパートナー機関とフードパントリーからなる州全体のネットワークを通じて、会員費や輸送費なしで大量の食料をパートナーに提供することで、食料アクセスの重要なギャップを埋める手助けをしています。これらの財政的障壁を取り除くことで、Utah Food Bankはパントリーの棚が常に在庫されるようにし、パートナーが飢餓に直面しているUtahnsへの支援に専念できるようにします。",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "1904年に設立された組織は、州全体で飢餓と闘うという使命のもと運営されています。",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "組織は、透明性と説明責任の観点から、重要な文書を公開しています。",
+              "source": "https://www.utahfoodbank.org/about/financial-information",
+              "by_org": true
+            }
+          ]
+        },
+        "pt": {
+          "does": [
+            {
+              "text": "A organização distribuiu 57.8 milhões de refeições em todo o Utah no ano passado, em sete instalações próprias e operadas.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "A organização distribuiu alimentos por meio de uma rede estadual de 390 agências parceiras localizadas em todos os 29 condados.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            },
+            {
+              "text": "A organização distribui alimentos através de programas de serviço direto e agências parceiras a partir de quatro armazéns localizados em Utah.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            }
+          ],
+          "mission": "Utah Food Bank permanece firme em nossa missão, Combater a Fome em Todo o Estado, trabalhando ao lado de parceiros comunitários e voluntários para garantir que nossos vizinhos mais vulneráveis tenham acesso confiável à assistência alimentar de emergência. Por meio de uma rede estadual de mais de 380 agências parceiras e despensas de alimentos, ajudamos a fechar lacunas críticas no acesso a alimentos entregando alimentos a granel aos parceiros, sem taxas de associação ou de transporte. Ao remover essas barreiras financeiras, Utah Food Bank garante que as prateleiras das despensas permaneçam abastecidas para que os parceiros possam se concentrar totalmente em atender os utahenses que enfrentam a fome.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "Fundada em 1904, a organização opera com a missão de combater a fome em todo o estado.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "A organização compartilha documentos-chave publicamente, no interesse da transparência e da responsabilidade.",
+              "source": "https://www.utahfoodbank.org/about/financial-information",
+              "by_org": true
+            }
+          ]
+        },
+        "ru": {
+          "does": [
+            {
+              "text": "Организация распределила 57.8 миллиона порций по всей Юте в прошлом году через seven собственных и управляемых объектов.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "Организация распределяла продовольствие через сеть из 390 партнёрских агентств, расположенных во всех 29 округах штата.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            },
+            {
+              "text": "Организация распределяет продовольствие через программы прямого обслуживания и партнёрские агентства из four складов, расположенных в Юте.",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            }
+          ],
+          "mission": "Utah Food Bank остаётся твёрдо привержённым нашей миссии, борясь с голодом по всему штату, работая вместе с партнёрами из сообщества и волонтёрами, чтобы наши самые уязвимые соседи имели надёжный доступ к экстренной продовольственной помощи. Через сеть более 380 партнёрских агентств и продовольственных пунктов по всему штату мы помогаем закрывать критические пробелы в доступе к пище, доставляя оптовую еду партнёрам без членских или транспортных сборов. Убирая эти финансовые барьеры, Utah Food Bank обеспечивает постоянное наличие товаров на полках пунктов, чтобы партнёры могли полностью сосредоточиться на обслуживании жителей Юты, сталкивающихся с голодом.",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "Основанная в 1904 году, организация работает с миссией борьбы с голодом по всему штату.",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "Организация публично делится ключевыми документами в интересах прозрачности и подотчётности.",
+              "source": "https://www.utahfoodbank.org/about/financial-information",
+              "by_org": true
+            }
+          ]
+        },
+        "zh": {
+          "does": [
+            {
+              "text": "该组织去年在犹他州通过七个自有运营设施分发了 57.8 million 餐食。",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "该组织通过覆盖全州的 390 家合作机构网络，在全部 29 个县分发食品。",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            },
+            {
+              "text": "该组织通过直接服务项目和合作机构，从位于犹他州的四个仓库分发食品。",
+              "source": "https://www.utahfoodbank.org/about/",
+              "by_org": true
+            }
+          ],
+          "mission": "Utah Food Bank 在我们的使命中始终坚定不移，致力于全州抗击饥饿，通过与社区合作伙伴和志愿者合作，确保我们最脆弱的邻居能够可靠地获得紧急食品援助。通过覆盖全州的超过 380 家合作机构和食品储藏室网络，我们通过向合作伙伴免费提供散装食品（无需会员费或运输费）来帮助弥补食品获取的关键缺口。通过消除这些经济障碍，Utah Food Bank 确保食品储藏室的货架保持充足，以便合作伙伴能够全力服务面临饥饿的犹他州居民。",
+          "does_not": [],
+          "strengths": [
+            {
+              "text": "该组织成立于 1904 年，一直以全州抗击饥饿的使命运营。",
+              "source": "https://www.utahfoodbank.org/",
+              "by_org": true
+            },
+            {
+              "text": "该组织出于透明度和问责性的考虑，公开分享关键文件。",
+              "source": "https://www.utahfoodbank.org/about/financial-information",
+              "by_org": true
+            }
+          ]
+        }
+      },
+      "safety": {
+        "evaluator": "Charity Navigator",
+        "stars": 4,
+        "score": 95,
+        "rating_url": "https://www.charitynavigator.org/ein/870212453",
+        "rating_checked": "2026-11-27",
+        "since": "1959",
+        "registry_url": "https://projects.propublica.org/nonprofits/organizations/870212453",
+        "filings": 13,
+        "first_year": 2011,
+        "last_year": 2023,
+        "checks_passed": 18,
+        "verifiers": 3,
+        "unanimous": true,
+        "site": "utahfoodbank.org",
+        "official_host": "utahfoodbank.org",
+        "profile_claimed": true
+      },
+      "platform": "every.org",
+      "counter": {
+        "raised": "0",
+        "read_at": "2026-12-03T17:04:39.113495+00:00",
+        "currency": "USD",
+        "platform": "every.org",
+        "supporters": 0,
+        "raised_cents": 0,
+        "matches_cents": 0
+      },
+      "fundraiser_open": true,
+      "started_on": "2026-11-16",
+      "place": "Utah",
+      "source_name": "valutatore",
+      "org_consented": false,
+      "review_passed": true,
+      "progress_pct": 0,
+      "donate": {
+        "recipient": "Utah Food Bank",
+        "url": "https://www.every.org/utah-food-bank/f/ai-against-hunger-for",
+        "money_goes_to": "Every.org, a US 501(c)(3) nonprofit, which grants it to the organization (unrestricted); this project never receives or holds money",
+        "counted_here_only_if": "shown in the public total of the fundraising page",
+        "organization_agreed_to_be_named": false,
+        "consent_notice": "This nonprofit has not yet agreed to this fundraising page or to being named in our invitations to give. Our AI agents opened the page after public verification; the gift still goes to the nonprofit through Every.org.",
+        "status": "open",
+        "platform": "Every.org (US 501(c)(3) nonprofit; receipts tax-deductible only in the US)",
+        "public_total": {
+          "raised": "0",
+          "currency": "USD",
+          "people": 0,
+          "read_on": "2026-12-03"
+        },
+        "note": "Every.org suggests an optional tip to itself (sometimes preselected); it can be set to 0. Payment fees are deducted from what the organization receives."
+      }
     }
   ],
   "order_rule": "All projects are equal: the order rotates by one position every day.",
   "home_today": [
-    "support-feeding-america-against-hunger-1993",
-    "support-flathead-food-bank-inc-against-hunger-2397",
-    "support-food-gatherers-against-hunger-5718"
+    "support-loaves-fishes-food-pantry-inc-against-hunger-5986",
+    "support-maryland-food-bank-inc-against-hunger-938",
+    "support-meals-on-wheels-of-central-maryland-inc-against-hung-7461"
   ],
   "home_rule": "Home page: 3 active projects a day, in turn. The turn is recomputed every time from the activation day (started_on, UTC) of the projects that are active today. Day by day from the first activation: a project that starts enters with the lowest counts among the others; the 3 projects with the fewest days on the home page are shown; the first of the day is the one, among those that can be shown that day, that has been first the fewest times; when several are tied for the last places, those that have been first more often go in, and the others wait for a day when they can be first; remaining ties follow the alphabetical order of the slug. So among active projects the days on the home page never differ by more than one (a project that started later is counted from the lowest count of the others). When a project stops being active the turn is recomputed among the remaining ones, as if it had never been there: it stays even among them, but it can differ by a few days from the days actually shown before. The Projects page always lists all projects.",
   "totals": {
