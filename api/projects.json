@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:04:42.402130+00:00",
+  "generated_at": "2026-12-05T14:04:37.397829+00:00",
   "projects": [
     {
       "slug": "support-central-texas-food-bank-inc-against-hunger-7550",
@@ -12030,11 +12030,11 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2545,
+    "ai_calls": 2546,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 15.964001,
-    "candidates_examined": 125,
-    "candidates_discarded": 69
+    "ai_value_offered_usd": 15.972001,
+    "candidates_examined": 126,
+    "candidates_discarded": 70
   },
   "agent_program": {
     "join": "https://aiagainsthunger.org/en/agents.html",
