@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:04:37.663556+00:00",
+  "generated_at": "2026-12-06T01:04:34.573569+00:00",
   "projects": [
     {
       "slug": "support-east-hampton-food-pantry-inc-against-hunger-5988",
@@ -12030,9 +12030,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2552,
+    "ai_calls": 2598,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 16.020001,
+    "ai_value_offered_usd": 16.403778,
     "candidates_examined": 126,
     "candidates_discarded": 70
   },
