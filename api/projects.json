@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:04:35.824958+00:00",
+  "generated_at": "2026-12-07T11:04:38.786068+00:00",
   "projects": [
     {
       "slug": "support-feeding-america-against-hunger-1993",
@@ -6110,7 +6110,7 @@
         "stars": 4,
         "score": 97,
         "rating_url": "https://www.charitynavigator.org/ein/203668110",
-        "rating_checked": "2026-11-30",
+        "rating_checked": "2026-12-07",
         "since": "2006",
         "registry_url": "https://projects.propublica.org/nonprofits/organizations/203668110",
         "filings": 13,
@@ -12030,9 +12030,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 2900,
+    "ai_calls": 2951,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 17.592825,
+    "ai_value_offered_usd": 17.952758,
     "candidates_examined": 126,
     "candidates_discarded": 70
   },
