@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:04:34.352322+00:00",
+  "generated_at": "2026-12-09T04:04:38.722741+00:00",
   "projects": [
     {
       "slug": "support-food-gatherers-against-hunger-5718",
@@ -12030,9 +12030,9 @@
     "costs": {
       "USD": 8.5
     },
-    "ai_calls": 3288,
+    "ai_calls": 3321,
     "ai_cost_real_usd": 0.0,
-    "ai_value_offered_usd": 19.137201,
+    "ai_value_offered_usd": 19.294885,
     "candidates_examined": 126,
     "candidates_discarded": 70
   },
